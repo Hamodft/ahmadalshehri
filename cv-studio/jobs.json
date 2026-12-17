@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-17T00:00:12.172Z",
+  "updatedAt": "2026-12-17T05:45:14.724Z",
   "jobs": [
+    {
+      "id": "linkedin:4501625552",
+      "source": "linkedin",
+      "title": "Sales Bus Dev Assoc Manager",
+      "company": "PepsiCo",
+      "location": "Dammam, Eastern, Saudi Arabia",
+      "description": "Sales Bus Dev Assoc Manager opportunity at PepsiCo in Dammam, Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-bus-dev-assoc-manager-at-pepsico-4501625552",
+      "date": "2026-12-17T00:00:00.000Z",
+      "dateLabel": "17 Dec 2026"
+    },
+    {
+      "id": "linkedin:4502318636",
+      "source": "linkedin",
+      "title": "KSA-Jeddah-Dark Store Manager",
+      "company": "Keemart",
+      "location": "Jiddah, Makkah, Saudi Arabia",
+      "description": "KSA-Jeddah-Dark Store Manager opportunity at Keemart in Jiddah, Makkah, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/ksa-jeddah-dark-store-manager-at-keemart-4502318636",
+      "date": "2026-12-17T00:00:00.000Z",
+      "dateLabel": "17 Dec 2026"
+    },
+    {
+      "id": "linkedin:4503052548",
+      "source": "linkedin",
+      "title": "Area Retail Sales Manager",
+      "company": "Deraah Trading Company",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Area Retail Sales Manager opportunity at Deraah Trading Company in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/area-retail-sales-manager-at-deraah-trading-company-4503052548",
+      "date": "2026-12-16T00:00:00.000Z",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "id": "linkedin:4503042897",
+      "source": "linkedin",
+      "title": "Area Sales Supervisor",
+      "company": "Deraah Trading Company",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Job description Role description We are hiring Area Sales Supervisors with retail experience across Saudi Arabia. Open locations include Riyadh, Jeddah, Makkah, Madinah, the Eastern Province, and other regions of the Kingdom. The Area Sales Supervisor reports to the Area Manager and oversees a team of sales representatives in an assigned territory, making sure sales and visit plans are carried out and targets are met for every representative and customer. Assign sales routes and visits to representatives and track adherence. Hold a short morning meeting with the team to review daily targets. Accompany representatives in the field, evaluate selling technique, and coach on the spot. Track each representative's daily, weekly, and monthly targets, and act quickly when sales decline. Ensure product availability and good display at points of sale, and apply approved promotions and prices. Report competitor activity to the Area Manager. Visit key customers in the territory, resolve complaints, and follow up on collections and credit limits. Review representatives' daily reports, submit a weekly report, train new representatives, and track company assets assigned to the team. Key performance indicators: territory and per-representative target achievement, visit plan adherence, numeric distribution, collection rate, and active and new customers. Qualifications Bachelor's degree or diploma in Business Administration, Marketing, or equivalent. 4 to 6 years of field retail sales experience, including 1 to 2 years in a supervisory role. Good knowledge of retail stores and points of sale, and of merchandising and planogram standards. Valid driving license. Field coaching and close follow-up skills. Problem solving and customer handling. Organization and time management. Proficiency in Excel and electronic sales systems.",
+      "url": "https://sa.linkedin.com/jobs/view/area-sales-supervisor-at-deraah-trading-company-4503042897",
+      "date": "2026-12-16T00:00:00.000Z",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "id": "linkedin:4502118419",
+      "source": "linkedin",
+      "title": "Chery National Sales Manager",
+      "company": "Chery Saudi Arabia",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Chery National Sales Manager opportunity at Chery Saudi Arabia in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/chery-national-sales-manager-at-chery-saudi-arabia-4502118419",
+      "date": "2026-12-16T00:00:00.000Z",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "id": "linkedin:4502101215",
+      "source": "linkedin",
+      "title": "KSA-Dammam-Dark Store Manager",
+      "company": "Keemart",
+      "location": "Dammam, Eastern, Saudi Arabia",
+      "description": "KSA-Dammam-Dark Store Manager opportunity at Keemart in Dammam, Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/ksa-dammam-dark-store-manager-at-keemart-4502101215",
+      "date": "2026-12-16T00:00:00.000Z",
+      "dateLabel": "16 Dec 2026"
+    },
     {
       "id": "linkedin:4502106039",
       "source": "linkedin",
@@ -13,6 +79,39 @@
       "dateLabel": "16 Dec 2026"
     },
     {
+      "id": "linkedin:4478545765",
+      "source": "linkedin",
+      "title": "Manager - Brand Training",
+      "company": "Apparel Group",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Manager - Brand Training opportunity at Apparel Group in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/manager-brand-training-at-apparel-group-4478545765",
+      "date": "2026-12-16T00:00:00.000Z",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "id": "linkedin:4467635536",
+      "source": "linkedin",
+      "title": "Sales Supervisor (Go to market)",
+      "company": "PepsiCo",
+      "location": "Dammam, Eastern, Saudi Arabia",
+      "description": "Sales Supervisor (Go to market) opportunity at PepsiCo in Dammam, Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-supervisor-go-to-market-at-pepsico-4467635536",
+      "date": "2026-12-16T00:00:00.000Z",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501159286",
+      "source": "linkedin",
+      "title": "مدير الأعمال التجارية الزراعية",
+      "company": "شركة الياسين الزراعية",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "مدير الأعمال التجارية الزراعية opportunity at شركة الياسين الزراعية in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-at-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D8%A7%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-4501159286",
+      "date": "2026-12-16T00:00:00.000Z",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
       "id": "linkedin:4501147816",
       "source": "linkedin",
       "title": "Sales Manager - Valves & Closures - AM",
@@ -20,6 +119,17 @@
       "location": "Dammam, Eastern, Saudi Arabia",
       "description": "Sales Manager - Valves & Closures - AM opportunity at Celeros Flow Technology in Dammam, Eastern, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/sales-manager-valves-closures-am-at-celeros-flow-technology-4501147816",
+      "date": "2026-12-16T00:00:00.000Z",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501160545",
+      "source": "linkedin",
+      "title": "Dammam Port Area Manager",
+      "company": "Saudi Railway Company",
+      "location": "Dammam, Eastern, Saudi Arabia",
+      "description": "Dammam Port Area Manager opportunity at Saudi Railway Company in Dammam, Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/dammam-port-area-manager-at-saudi-railway-company-4501160545",
       "date": "2026-12-16T00:00:00.000Z",
       "dateLabel": "16 Dec 2026"
     },
@@ -101,17 +211,6 @@
       "dateLabel": "16 Dec 2026"
     },
     {
-      "id": "linkedin:4502101215",
-      "source": "linkedin",
-      "title": "KSA-Dammam-Dark Store Manager",
-      "company": "Keemart",
-      "location": "Dammam, Eastern, Saudi Arabia",
-      "description": "KSA-Dammam-Dark Store Manager opportunity at Keemart in Dammam, Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/ksa-dammam-dark-store-manager-at-keemart-4502101215",
-      "date": "2026-12-16T00:00:00.000Z",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
       "id": "linkedin:4501159682",
       "source": "linkedin",
       "title": "Branch Manager",
@@ -119,28 +218,6 @@
       "location": "Riyadh, Saudi Arabia",
       "description": "Branch Manager opportunity at Future Fun Trading Company - شركة مستقبل المرح التجارية in Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/branch-manager-at-future-fun-trading-company-%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%AD-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-4501159682",
-      "date": "2026-12-16T00:00:00.000Z",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
-      "id": "linkedin:4503052548",
-      "source": "linkedin",
-      "title": "Area Retail Sales Manager",
-      "company": "Deraah Trading Company",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Job description Role description We are hiring an Area Sales Manager with retail experience to lead sales across a full geographic area in Saudi Arabia. Open locations include Riyadh, Jeddah, Makkah, Madinah, the Eastern Province, and other regions of the Kingdom. The Area Sales Manager reports to the Sales Manager and leads a team of area supervisors and sales representatives to deliver sales, collection, and profitability targets. Set the area's annual and quarterly sales plan and distribute targets across supervisors and sales representatives. Prepare the area budget and track expenses. Recruit, train, evaluate, and motivate supervisors and sales representatives. Open new markets and points of sale, and increase coverage and distribution. Manage relationships with hypermarket and supermarket chains and key accounts, and negotiate agreements. Monitor competitor activity and pricing, and recommend actions. Track collections, debt aging, and credit limits, and control discounts and promotions within approved authority. Submit weekly and monthly reports, and coordinate with marketing, warehousing, and supply teams. Key performance indicators: sales target achievement, year-over-year growth, collection rate, new customers and coverage, profit margin, and team retention. Qualifications Bachelor's degree in Business Administration, Marketing, or a related field. 8 to 10 years of retail sales experience, including at least 3 years in a supervisory or management role. Experience working with hypermarket and supermarket chains and key accounts; local market experience is a plus. Valid driving license. Strong leadership, team building, and performance management skills. Strategic planning and sales data analysis. Negotiation and large account management. Proficiency in Excel and CRM or ERP systems. Fluent Arabic; English is a plus.",
-      "url": "https://sa.linkedin.com/jobs/view/area-retail-sales-manager-at-deraah-trading-company-4503052548",
-      "date": "2026-12-16T00:00:00.000Z",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
-      "id": "linkedin:4478545765",
-      "source": "linkedin",
-      "title": "Manager - Brand Training",
-      "company": "Apparel Group",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Manager - Brand Training opportunity at Apparel Group in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/manager-brand-training-at-apparel-group-4478545765",
       "date": "2026-12-16T00:00:00.000Z",
       "dateLabel": "16 Dec 2026"
     },
@@ -167,28 +244,6 @@
       "dateLabel": "16 Dec 2026"
     },
     {
-      "id": "linkedin:4467635536",
-      "source": "linkedin",
-      "title": "Sales Supervisor (Go to market)",
-      "company": "PepsiCo",
-      "location": "Dammam, Eastern, Saudi Arabia",
-      "description": "Overview We Are PepsiCo PepsiCo products are enjoyed by consumers more than one billion times a day in more than 200 countries and territories around the world. PepsiCo generated more than $79 billion in net revenue in 2021, driven by a complementary beverage and convenient foods portfolio that includes LAY’S ®️, DORITOS ®️, CHEETOS ®️, GATORADE ®️, PEPSI ®️, QUAKER ®️ and more. PepsiCo's product portfolio includes a wide range of enjoyable foods and beverages, including many iconic brands that generate more than $1 billion each in estimated annual retail sales. Guiding PepsiCo is our vision to Be the Global Leader in Beverages and Convenient Foods by Winning with PepsiCo Positive (pep+). pep+ is our strategic end-to-end transformation that puts sustainability and human capital at the center of how we will create value and growth by operating within planetary boundaries and inspiring positive change for planet and people. Our employees drive our culture. No two days are the same; we are dynamic and full of passionate teams that embrace new ideas through our collaborative spirit. At PepsiCo, we know that our company can only succeed when our associates and the society we serve flourishes. We are committed to fostering a diverse workforce by creating a collaborative, equitable and inclusive space where everyone, regardless of what we look like, where we come from or who we love, has a voice. At PepsiCo we create a Space to be y( )u. “We are an equal opportunity employer and comply with the with the global human rights policies and equality laws in the countries we operate in, we value diversity at our company; it is an essential part of our success. We do not discriminate on the basis of age, pregnancy or marital/civil partnerships, religion or belief, gender, disability and we are Mowaamah -GOLD certified in Saudi.” Learn more about our culture and life at PepsiCo: https://stories.pepsicojobs.com/ Support Sales team in the field to identify opportunities for improvement and organize data and generate deeper channel insight in order to enhance the sales force’s productivity. This includes generating sales performance reports, support ATU/Training Agenda programs, delivering information and insight to the right people at the right time, including highlights of emerging problems, misalignments, and other challenges. In addition to implementing GTM potential solutions to sales force effectiveness challenges across a range of critical areas, such as customer segmentation & sales resource optimization. Responsibilities Implementing GTM solutions, track the sale",
-      "url": "https://sa.linkedin.com/jobs/view/sales-supervisor-go-to-market-at-pepsico-4467635536",
-      "date": "2026-12-16T00:00:00.000Z",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
-      "id": "linkedin:4501159286",
-      "source": "linkedin",
-      "title": "مدير الأعمال التجارية الزراعية",
-      "company": "شركة الياسين الزراعية",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "مدير الأعمال التجارية الزراعية opportunity at شركة الياسين الزراعية in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-at-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D8%A7%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-4501159286",
-      "date": "2026-12-16T00:00:00.000Z",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
       "id": "linkedin:4493044935",
       "source": "linkedin",
       "title": "Channel Account Manager (KSA)",
@@ -200,17 +255,6 @@
       "dateLabel": "16 Dec 2026"
     },
     {
-      "id": "linkedin:4503042897",
-      "source": "linkedin",
-      "title": "Area Sales Supervisor",
-      "company": "Deraah Trading Company",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Job description Role description We are hiring Area Sales Supervisors with retail experience across Saudi Arabia. Open locations include Riyadh, Jeddah, Makkah, Madinah, the Eastern Province, and other regions of the Kingdom. The Area Sales Supervisor reports to the Area Manager and oversees a team of sales representatives in an assigned territory, making sure sales and visit plans are carried out and targets are met for every representative and customer. Assign sales routes and visits to representatives and track adherence. Hold a short morning meeting with the team to review daily targets. Accompany representatives in the field, evaluate selling technique, and coach on the spot. Track each representative's daily, weekly, and monthly targets, and act quickly when sales decline. Ensure product availability and good display at points of sale, and apply approved promotions and prices. Report competitor activity to the Area Manager. Visit key customers in the territory, resolve complaints, and follow up on collections and credit limits. Review representatives' daily reports, submit a weekly report, train new representatives, and track company assets assigned to the team. Key performance indicators: territory and per-representative target achievement, visit plan adherence, numeric distribution, collection rate, and active and new customers. Qualifications Bachelor's degree or diploma in Business Administration, Marketing, or equivalent. 4 to 6 years of field retail sales experience, including 1 to 2 years in a supervisory role. Good knowledge of retail stores and points of sale, and of merchandising and planogram standards. Valid driving license. Field coaching and close follow-up skills. Problem solving and customer handling. Organization and time management. Proficiency in Excel and electronic sales systems.",
-      "url": "https://sa.linkedin.com/jobs/view/area-sales-supervisor-at-deraah-trading-company-4503042897",
-      "date": "2026-12-16T00:00:00.000Z",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
       "id": "linkedin:4503068916",
       "source": "linkedin",
       "title": "Business Development & Sales Manager",
@@ -218,28 +262,6 @@
       "location": "Riyadh, Saudi Arabia",
       "description": "Purpose of the role: Grow the client base in sectors linked to Vision 2030 and own the company’s commercial activity, so that sales are kept separate from auditing and certification decisions. Key responsibilities Build and run the sales plan to reach the 2027 revenue target, with a pipeline of at least 130 qualified prospects. Win new clients in government and semi-government entities, banking, healthcare, food, IT and industry. Launch the newly accredited schemes (ISO 13485, ISO/IEC 17065 (BRCGS), EFQM) once accreditation is granted. Manage key accounts and protect renewals and surveillance revenue from existing clients. Track tenders on Etimad and other platforms, and lead bid preparation with the technical team. Set prices and discount limits with the Certification Manager, within the approved fee schedule. Report monthly on pipeline, conversion, revenue and collections. Lead and develop the Sales & Contracts Specialist. Keep all sales activity free of consultancy or audit promises, as impartiality rules require. Qualifications and experience Bachelor’s degree in business, engineering or a related field. At least 8 years in B2B sales, including at least 4 years selling certification, inspection, testing or management-system services in Saudi Arabia ( Prefered) Working knowledge of ISO management system standards (ISO 9001, 14001, 45001, 27001, 22000) and how accredited certification works. Experience with government tenders (Etimad). Preferred: A lead auditor or ISO awareness qualification; previous work in a certification body. Skills An existing network with government, semi-government and large private clients in the Kingdom. Negotiation, proposal writing and presentation skills. Fluent Arabic and English, written and spoken. CRM and Excel. Success measures New-client revenue against target, number of new clients, conversion rate, renewal rate and collection period.",
       "url": "https://sa.linkedin.com/jobs/view/business-development-sales-manager-at-fnrco-4503068916",
-      "date": "2026-12-16T00:00:00.000Z",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
-      "id": "linkedin:4502118419",
-      "source": "linkedin",
-      "title": "Chery National Sales Manager",
-      "company": "Chery Saudi Arabia",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Chery National Sales Manager opportunity at Chery Saudi Arabia in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/chery-national-sales-manager-at-chery-saudi-arabia-4502118419",
-      "date": "2026-12-16T00:00:00.000Z",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
-      "id": "linkedin:4501160545",
-      "source": "linkedin",
-      "title": "Dammam Port Area Manager",
-      "company": "Saudi Railway Company",
-      "location": "Dammam, Eastern, Saudi Arabia",
-      "description": "Dammam Port Area Manager opportunity at Saudi Railway Company in Dammam, Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/dammam-port-area-manager-at-saudi-railway-company-4501160545",
       "date": "2026-12-16T00:00:00.000Z",
       "dateLabel": "16 Dec 2026"
     },
@@ -288,13 +310,24 @@
       "dateLabel": "15 Dec 2026"
     },
     {
-      "id": "linkedin:4500387779",
+      "id": "linkedin:4477264613",
       "source": "linkedin",
-      "title": "مدير مبيعات",
-      "company": "Ideas Window",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "مدير مبيعات | Sales Manager تعلن مجموعة نافذة الأفكار عن رغبتها في استقطاب مدير مبيعات لقيادة وتطوير المنظومة البيعية لعلاماتها التجارية، وتحقيق النمو المستدام وتوسيع قاعدة العملاء. المهام والمسؤوليات: إعداد الاستراتيجيات والخطط البيعية والتنفيذية. تحقيق مستهدفات المبيعات والإيرادات السنوية. تطوير الفرص التجارية واستقطاب العملاء في القطاعين الحكومي والخاص. بناء وإدارة العلاقات مع العملاء والشركاء الاستراتيجيين. دراسة الأسواق وتحليل المنافسين وتحديد الفرص التجارية. إدارة فريق المبيعات وتطوير مهاراته ورفع كفاءته. إدارة عمليات التفاوض وإعداد العروض التجارية وإغلاق الصفقات. تطوير وإدارة منظومة علاقات العملاء (CRM). توظيف أدوات الذكاء الاصطناعي في المبيعات والتحليل والأتمتة. إعداد التوقعات البيعية ومؤشرات الأداء وتقارير النتائج. المؤهلات المطلوبة: خبرة عملية تتجاوز خمس سنوات في مجال المبيعات وتطوير الأعمال. بكالوريوس في إدارة الأعمال أو التسويق أو تخصص ذي صلة. خبرة في إدارة فرق المبيعات وتحقيق المستهدفات. خبرة في المبيعات للقطاعين الحكومي والخاص (B2B & B2G). إتقان أدوات الذكاء الاصطناعي وأنظمة إدارة علاقات العملاء. مهارات قيادية وتحليلية وتفاوضية متقدمة. إجادة اللغتين العربية والإنجليزية. تُفضل الخبرة في قطاعات المعارض والفعاليات والتصميم والإنتاج. 📍 مقر العمل: الرياض، المملكة العربية السعودية. التقديم: يرجى إرسال السيرة الذاتية ونبذة عن الإنجازات البيعية والخبرات المهنية السابقة عبر الرسائل الخاصة. Sales Manager Ideas Window Group is seeking an experienced Sales Manager to lead and develop sales operations across its brands, drive sustainable growth, and expand its client base. Key Responsibilities: Develop sales strategies and execution plans. Achieve annual sales and revenue targets. Develop business opportunities and acquire clients across the government and private sectors. Build and manage relationships with clients and strategic partners. Conduct market research, analyze competitors, and identify business opportunities. Manage, develop, and improve sales team performance. Manage negotiations, prepare commercial proposals, and close deals. Develop and manage customer relationship management (CRM) systems. Leverage AI tools for sales, analytics, and automation. Develop sales forecasts, KPIs, and performance reports. Requirements: Over five years of professional experience in sales and business development. Bachelor’s degree in Business Administration, Marketing, or a related field. Experience in managing sales teams and achieving sales targets. Experience in B2B and B2G sales. Proficiency in AI tools and CRM systems. Strong leadership, analytical, and negotiation skills. Proficiency in Arabic and English. Experience in exhibitions, events, design, and p",
-      "url": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-at-ideas-window-4500387779",
+      "title": "Sales Manager - Saudi Arabia/Riyadh",
+      "company": "Siemens",
+      "location": "Riyadh Region",
+      "description": "Sales Manager – Saudi Arabia / Riyadh Siemens strongly believes in the value of a Digital Portfolio, hence Smart Infrastructure combines Digital Power Distribution and Digital Building Infrastructure technologies. Our Digital Portfolio will enable our customers to enjoy occupant’s intuitive buildings which are comfortable, safe, secure and energy efficient. Smart infrastructure from Siemens intelligently connects energy systems, buildings and industries to adapt and evolve the way we live and work. We work together with customers and partners to build an ecosystem that intuitively responds to the needs of people and helps customers to better use resources. It helps our customers to thrive, communities to progress and supports sustainable development. Join our Smart Infrastructure as a “Sales Manager – Power System Protection , Automation and Telecommunication system” and help us re-imagine the world by finding solutions and making the world a smarter place for tomorrow. Your Role – International, Challenging And Future-Oriented! Demonstrate complete Electrical Networks in Power Distribution particularly in MV 11kV to 33kV networks Have in-depth knowledge of HV/MV Substations Electrical network requirements Demonstrating accountability for functional, business, and broad company objectives for the Power Utility business. Shall have extensive knowledge of proposing fit digitalization solution based on Customer needs. Follow defined business processes that meet business needs across the organization. Self-driven individual with clear goal in achieving aggressive growth targets in all markets Build and enhance customer relationships which enables repetitive business. Developing customer strategies, campaign plans, and contribute to their execution. Establish close collaboration with stake holders like Tendering, Business Administration, Execution teams within the Business Unit which enables flaw performance throughout the sales cycle. Customer satisfaction evaluations, plans, and follow through. Demonstration of commercial and technical expertise in specific market. Drive core sales strategy and growth initiatives within the region. Evolve various business models like JV’s/Silent Consortium/Open Consortium options depending on the Customer requirements. Your Qualifications And Skills – Digital And Solid! Bachelor’s degree in Electrical Engineering or a related field. 10 years of experience in the Power Utilities market. Strong expertise in Protection Relays, Substation Automation Systems (SAS), and Telecommunication/Communication Solutions. Proven experience",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-saudi-arabia-riyadh-at-siemens-4477264613",
+      "date": "2026-12-15T00:00:00.000Z",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "id": "linkedin:4494127385",
+      "source": "linkedin",
+      "title": "Regional Sales Manager - MAXUS (Riyadh | Jeddah | Dammam) | Al-Futtaim Automotive | FAMCO",
+      "company": "Al-Futtaim",
+      "location": "Saudi Arabia",
+      "description": "Job Requisition ID: 183744 About Al-Futtaim Established in the 1930s, Al-Futtaim is one of the most diversified and progressive privately held regional businesses, headquartered in Dubai. Operating across more than 20 countries, the Group spans automotive, financial services, real estate, retail and health. With more than 40,000 employees, Al-Futtaim represents over 200 of the world’s most recognised brands, including Toyota, Lexus, IKEA, ACE and Marks & Spencer. Driven by its purpose to enrich lives and elevate communities, Al-Futtaim focuses on digital innovation, AI, sustainable growth and strategic partnerships, creating long-term value for customers, communities and partners while building a responsible legacy for future generations. Overview Of The Role MAXUS is expanding in Saudi Arabia, and we are recruiting three Regional Sales Managers to lead the Central, Western and Eastern markets. Each role owns regional performance for our pick-up and van portfolio, combining hands-on market development with strong team leadership and commercial discipline. You will build regional market presence, develop the sales pipeline and deliver unit, revenue, gross-margin and collection targets. What You Will Do Develop and execute a regional sales plan by city, customer segment, model, channel and application. Lead daily sales activity, pipeline reviews, account allocation, forecasting and monthly target closure. Build relationships with SMEs, fleets, leasing and rental companies, government customers, contractors, logistics operators and local business groups. Drive demonstrations, fleet evaluations, customer events and branch-level market activation. Ensure quotations, discounts, payment terms, documentation and credit approvals comply with commercial policy. Coordinate product availability, registration, delivery, aftersales support and customer issue resolution. Provide timely regional intelligence on competitors, pricing, tenders, projects and replacement opportunities. Required Skills To Be Successful 7+ years of automotive sales experience, with at least 3 years leading a territory, branch or regional team. Experience in light commercial vehicles, pick-ups, vans, fleet sales or a closely related automotive segment. Established knowledge and customer networks in Riyadh/Central, Jeddah/Western or Dammam/Eastern Region. Bachelor degree in Business, Engineering, Automotive, Marketing or a related field. About The Team You will be part of the Vans & Pick-ups business, leading a regional sales structure that supports Vans & Pick-ups across KSA. The role includes ",
+      "url": "https://sa.linkedin.com/jobs/view/regional-sales-manager-maxus-riyadh-jeddah-dammam-al-futtaim-automotive-famco-at-al-futtaim-4494127385",
       "date": "2026-12-15T00:00:00.000Z",
       "dateLabel": "15 Dec 2026"
     },
@@ -310,17 +343,6 @@
       "dateLabel": "15 Dec 2026"
     },
     {
-      "id": "linkedin:4501464614",
-      "source": "linkedin",
-      "title": "Assistant Store Manager",
-      "company": "TASC Outsourcing",
-      "location": "Jeddah, Makkah, Saudi Arabia",
-      "description": "Assistant Store Manager opportunity at TASC Outsourcing in Jeddah, Makkah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/assistant-store-manager-at-tasc-outsourcing-4501464614",
-      "date": "2026-12-15T00:00:00.000Z",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
       "id": "linkedin:4502638740",
       "source": "linkedin",
       "title": "Sales Training Sr. Manager",
@@ -328,17 +350,6 @@
       "location": "Jeddah, Makkah, Saudi Arabia",
       "description": "Sales Training Sr. Manager opportunity at Abdul Latif Jameel Motors in Jeddah, Makkah, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/sales-training-sr-manager-at-abdul-latif-jameel-motors-4502638740",
-      "date": "2026-12-15T00:00:00.000Z",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "id": "linkedin:4502620955",
-      "source": "linkedin",
-      "title": "AI Solutions & Training Lead",
-      "company": "Rainmaking",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "AI Solutions & Training Lead opportunity at Rainmaking in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/ai-solutions-training-lead-at-rainmaking-4502620955",
       "date": "2026-12-15T00:00:00.000Z",
       "dateLabel": "15 Dec 2026"
     },
@@ -376,6 +387,39 @@
       "dateLabel": "15 Dec 2026"
     },
     {
+      "id": "linkedin:4500387779",
+      "source": "linkedin",
+      "title": "مدير مبيعات",
+      "company": "Ideas Window",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "مدير مبيعات | Sales Manager تعلن مجموعة نافذة الأفكار عن رغبتها في استقطاب مدير مبيعات لقيادة وتطوير المنظومة البيعية لعلاماتها التجارية، وتحقيق النمو المستدام وتوسيع قاعدة العملاء. المهام والمسؤوليات: إعداد الاستراتيجيات والخطط البيعية والتنفيذية. تحقيق مستهدفات المبيعات والإيرادات السنوية. تطوير الفرص التجارية واستقطاب العملاء في القطاعين الحكومي والخاص. بناء وإدارة العلاقات مع العملاء والشركاء الاستراتيجيين. دراسة الأسواق وتحليل المنافسين وتحديد الفرص التجارية. إدارة فريق المبيعات وتطوير مهاراته ورفع كفاءته. إدارة عمليات التفاوض وإعداد العروض التجارية وإغلاق الصفقات. تطوير وإدارة منظومة علاقات العملاء (CRM). توظيف أدوات الذكاء الاصطناعي في المبيعات والتحليل والأتمتة. إعداد التوقعات البيعية ومؤشرات الأداء وتقارير النتائج. المؤهلات المطلوبة: خبرة عملية تتجاوز خمس سنوات في مجال المبيعات وتطوير الأعمال. بكالوريوس في إدارة الأعمال أو التسويق أو تخصص ذي صلة. خبرة في إدارة فرق المبيعات وتحقيق المستهدفات. خبرة في المبيعات للقطاعين الحكومي والخاص (B2B & B2G). إتقان أدوات الذكاء الاصطناعي وأنظمة إدارة علاقات العملاء. مهارات قيادية وتحليلية وتفاوضية متقدمة. إجادة اللغتين العربية والإنجليزية. تُفضل الخبرة في قطاعات المعارض والفعاليات والتصميم والإنتاج. 📍 مقر العمل: الرياض، المملكة العربية السعودية. التقديم: يرجى إرسال السيرة الذاتية ونبذة عن الإنجازات البيعية والخبرات المهنية السابقة عبر الرسائل الخاصة. Sales Manager Ideas Window Group is seeking an experienced Sales Manager to lead and develop sales operations across its brands, drive sustainable growth, and expand its client base. Key Responsibilities: Develop sales strategies and execution plans. Achieve annual sales and revenue targets. Develop business opportunities and acquire clients across the government and private sectors. Build and manage relationships with clients and strategic partners. Conduct market research, analyze competitors, and identify business opportunities. Manage, develop, and improve sales team performance. Manage negotiations, prepare commercial proposals, and close deals. Develop and manage customer relationship management (CRM) systems. Leverage AI tools for sales, analytics, and automation. Develop sales forecasts, KPIs, and performance reports. Requirements: Over five years of professional experience in sales and business development. Bachelor’s degree in Business Administration, Marketing, or a related field. Experience in managing sales teams and achieving sales targets. Experience in B2B and B2G sales. Proficiency in AI tools and CRM systems. Strong leadership, analytical, and negotiation skills. Proficiency in Arabic and English. Experience in exhibitions, events, design, and p",
+      "url": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-at-ideas-window-4500387779",
+      "date": "2026-12-15T00:00:00.000Z",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501464614",
+      "source": "linkedin",
+      "title": "Assistant Store Manager",
+      "company": "TASC Outsourcing",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "description": "Assistant Store Manager opportunity at TASC Outsourcing in Jeddah, Makkah, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/assistant-store-manager-at-tasc-outsourcing-4501464614",
+      "date": "2026-12-15T00:00:00.000Z",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "id": "linkedin:4502620955",
+      "source": "linkedin",
+      "title": "AI Solutions & Training Lead",
+      "company": "Rainmaking",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "AI Solutions & Training Lead opportunity at Rainmaking in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/ai-solutions-training-lead-at-rainmaking-4502620955",
+      "date": "2026-12-15T00:00:00.000Z",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
       "id": "linkedin:4492004903",
       "source": "linkedin",
       "title": "Sales Supervisor",
@@ -387,17 +431,6 @@
       "dateLabel": "15 Dec 2026"
     },
     {
-      "id": "linkedin:4494127385",
-      "source": "linkedin",
-      "title": "Regional Sales Manager - MAXUS (Riyadh | Jeddah | Dammam) | Al-Futtaim Automotive | FAMCO",
-      "company": "Al-Futtaim",
-      "location": "Saudi Arabia",
-      "description": "Regional Sales Manager - MAXUS (Riyadh | Jeddah | Dammam) | Al-Futtaim Automotive | FAMCO opportunity at Al-Futtaim in Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/regional-sales-manager-maxus-riyadh-jeddah-dammam-al-futtaim-automotive-famco-at-al-futtaim-4494127385",
-      "date": "2026-12-15T00:00:00.000Z",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
       "id": "linkedin:4498578267",
       "source": "linkedin",
       "title": "Trade Marketing Manager - Saudi Arabia",
@@ -405,17 +438,6 @@
       "location": "Jiddah, Makkah, Saudi Arabia",
       "description": "Trade Marketing Manager - Saudi Arabia opportunity at EssilorLuxottica in Jiddah, Makkah, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/trade-marketing-manager-saudi-arabia-at-essilorluxottica-4498578267",
-      "date": "2026-12-15T00:00:00.000Z",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "id": "linkedin:4477264613",
-      "source": "linkedin",
-      "title": "Sales Manager - Saudi Arabia/Riyadh",
-      "company": "Siemens",
-      "location": "Riyadh Region",
-      "description": "Sales Manager - Saudi Arabia/Riyadh opportunity at Siemens in Riyadh Region.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-saudi-arabia-riyadh-at-siemens-4477264613",
       "date": "2026-12-15T00:00:00.000Z",
       "dateLabel": "15 Dec 2026"
     },
@@ -440,6 +462,94 @@
       "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-muhide-4500397365",
       "date": "2026-12-15T00:00:00.000Z",
       "dateLabel": "15 Dec 2026"
+    },
+    {
+      "id": "linkedin:4492035077",
+      "source": "linkedin",
+      "title": "Technical Sales Manager",
+      "company": "Synmatch AI",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Technical Sales Manager opportunity at Synmatch AI in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/technical-sales-manager-at-synmatch-ai-4492035077",
+      "date": "2026-12-14T00:00:00.000Z",
+      "dateLabel": "14 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501937382",
+      "source": "linkedin",
+      "title": "Sales Manager",
+      "company": "Ghithaa | غِذاء",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "description": "Sales Manager opportunity at Ghithaa | غِذاء in Jeddah, Makkah, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-ghithaa-%D8%BA%D9%90%D8%B0%D8%A7%D8%A1-4501937382",
+      "date": "2026-12-14T00:00:00.000Z",
+      "dateLabel": "14 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501924890",
+      "source": "linkedin",
+      "title": "Senior Commercial Manager",
+      "company": "People Group Arabia",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Senior Commercial Manager opportunity at People Group Arabia in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/senior-commercial-manager-at-people-group-arabia-4501924890",
+      "date": "2026-12-14T00:00:00.000Z",
+      "dateLabel": "14 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501939978",
+      "source": "linkedin",
+      "title": "MEP Commercial Lead",
+      "company": "Mace",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "MEP Commercial Lead opportunity at Mace in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/mep-commercial-lead-at-mace-4501939978",
+      "date": "2026-12-14T00:00:00.000Z",
+      "dateLabel": "14 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501978035",
+      "source": "linkedin",
+      "title": "Store Manager – Food & Beverage",
+      "company": "Procapita Group",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Store Manager – Food & Beverage opportunity at Procapita Group in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/store-manager-%E2%80%93-food-beverage-at-procapita-group-4501978035",
+      "date": "2026-12-14T00:00:00.000Z",
+      "dateLabel": "14 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501941153",
+      "source": "linkedin",
+      "title": "Business Development Manager – Infrastructure",
+      "company": "Trading and Development Partnership",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Business Development Manager – Infrastructure opportunity at Trading and Development Partnership in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-%E2%80%93-infrastructure-at-trading-and-development-partnership-4501941153",
+      "date": "2026-12-14T00:00:00.000Z",
+      "dateLabel": "14 Dec 2026"
+    },
+    {
+      "id": "linkedin:4493988945",
+      "source": "linkedin",
+      "title": "Senior KA Sales Manager",
+      "company": "SUPCON",
+      "location": "Eastern, Saudi Arabia",
+      "description": "Senior KA Sales Manager opportunity at SUPCON in Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/senior-ka-sales-manager-at-supcon-4493988945",
+      "date": "2026-12-14T00:00:00.000Z",
+      "dateLabel": "14 Dec 2026"
+    },
+    {
+      "id": "linkedin:4501935553",
+      "source": "linkedin",
+      "title": "Cluster Hotel Sales Manager",
+      "company": "Plaza Premium Group",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "description": "Cluster Hotel Sales Manager opportunity at Plaza Premium Group in Jeddah, Makkah, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/cluster-hotel-sales-manager-at-plaza-premium-group-4501935553",
+      "date": "2026-12-14T00:00:00.000Z",
+      "dateLabel": "14 Dec 2026"
     },
     {
       "id": "linkedin:4500939177",
@@ -475,50 +585,6 @@
       "dateLabel": "14 Dec 2026"
     },
     {
-      "id": "linkedin:4501937382",
-      "source": "linkedin",
-      "title": "Sales Manager",
-      "company": "Ghithaa | غِذاء",
-      "location": "Jeddah, Makkah, Saudi Arabia",
-      "description": "Sales Manager opportunity at Ghithaa | غِذاء in Jeddah, Makkah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-ghithaa-%D8%BA%D9%90%D8%B0%D8%A7%D8%A1-4501937382",
-      "date": "2026-12-14T00:00:00.000Z",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "id": "linkedin:4492035077",
-      "source": "linkedin",
-      "title": "Technical Sales Manager",
-      "company": "Synmatch AI",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Technical Sales Manager opportunity at Synmatch AI in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/technical-sales-manager-at-synmatch-ai-4492035077",
-      "date": "2026-12-14T00:00:00.000Z",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "id": "linkedin:4501924890",
-      "source": "linkedin",
-      "title": "Senior Commercial Manager",
-      "company": "People Group Arabia",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Senior Commercial Manager opportunity at People Group Arabia in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/senior-commercial-manager-at-people-group-arabia-4501924890",
-      "date": "2026-12-14T00:00:00.000Z",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "id": "linkedin:4501978035",
-      "source": "linkedin",
-      "title": "Store Manager – Food & Beverage",
-      "company": "Procapita Group",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Store Manager – Food & Beverage opportunity at Procapita Group in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/store-manager-%E2%80%93-food-beverage-at-procapita-group-4501978035",
-      "date": "2026-12-14T00:00:00.000Z",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
       "id": "linkedin:4502281140",
       "source": "linkedin",
       "title": "Regional Manager (m/w/d) Region Magdeburg-Stendal/ Altmark Kreis",
@@ -530,28 +596,6 @@
       "dateLabel": "14 Dec 2026"
     },
     {
-      "id": "linkedin:4501941153",
-      "source": "linkedin",
-      "title": "Business Development Manager – Infrastructure",
-      "company": "Trading and Development Partnership",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Business Development Manager – Infrastructure opportunity at Trading and Development Partnership in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-%E2%80%93-infrastructure-at-trading-and-development-partnership-4501941153",
-      "date": "2026-12-14T00:00:00.000Z",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "id": "linkedin:4493988945",
-      "source": "linkedin",
-      "title": "Senior KA Sales Manager",
-      "company": "SUPCON",
-      "location": "Eastern, Saudi Arabia",
-      "description": "Senior KA Sales Manager opportunity at SUPCON in Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/senior-ka-sales-manager-at-supcon-4493988945",
-      "date": "2026-12-14T00:00:00.000Z",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
       "id": "linkedin:4500972871",
       "source": "linkedin",
       "title": "Salesforce Operations Senior Manager",
@@ -559,17 +603,6 @@
       "location": "Saudi Arabia",
       "description": "Salesforce Operations Senior Manager opportunity at Jobgether in Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/salesforce-operations-senior-manager-at-jobgether-4500972871",
-      "date": "2026-12-14T00:00:00.000Z",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "id": "linkedin:4501939978",
-      "source": "linkedin",
-      "title": "MEP Commercial Lead",
-      "company": "Mace",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "MEP Commercial Lead opportunity at Mace in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/mep-commercial-lead-at-mace-4501939978",
       "date": "2026-12-14T00:00:00.000Z",
       "dateLabel": "14 Dec 2026"
     },
@@ -607,17 +640,6 @@
       "dateLabel": "14 Dec 2026"
     },
     {
-      "id": "linkedin:4501935553",
-      "source": "linkedin",
-      "title": "Cluster Hotel Sales Manager",
-      "company": "Plaza Premium Group",
-      "location": "Jeddah, Makkah, Saudi Arabia",
-      "description": "Cluster Hotel Sales Manager opportunity at Plaza Premium Group in Jeddah, Makkah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/cluster-hotel-sales-manager-at-plaza-premium-group-4501935553",
-      "date": "2026-12-14T00:00:00.000Z",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
       "id": "linkedin:4497600631",
       "source": "linkedin",
       "title": "مدير مبيعات أنظمة تقنية",
@@ -645,7 +667,7 @@
       "title": "Area Sales Manager",
       "company": "Americana Foods",
       "location": "Jeddah, Makkah, Saudi Arabia",
-      "description": "Area Sales Manager opportunity at Americana Foods in Jeddah, Makkah, Saudi Arabia.",
+      "description": "Job Summary The Area Sales role owns monthly, quarterly and annual sales targets across its territory, driving profitable growth through clear area plans and close tracking of performance. It widens distribution and outlet coverage, carries out Route-to-Market strategies, and keeps Perfect Store standards with strong in-store availability and visibility. It builds key customer relationships and keeps finances in check through collections, credit control and the efficient use of trade budgets. It leads and coaches the area sales team to build a disciplined, accountable, high-performing culture that follows company policies Key Responsibilities Sales Performance & Target Achievement Achieve monthly, quarterly, and annual sales targets across assigned channels and categories. Develop and execute area sales plans aligned with national business objectives. Monitor daily sales performance, run rates, and achievement against targets. Identify performance gaps and implement corrective action plans. Drive profitable volume growth and improve product mix. Distribution & Market Expansion Expand numeric and weighted distribution across the assigned territory. Identify potential customers and business expansion opportunities. Improve outlet coverage, customer productivity, and route efficiency. Ensure effective execution of Route-to-Market (RTM) strategies. Monitor competitor activities, market pricing, and promotional initiatives. Sales Execution & Operational Excellence Ensure effective execution of sales fundamentals and Perfect Store standards. Monitor product availability, visibility, merchandising, and promotional execution. Improve Field Capability Score (FCS), including BP, ECO, and LPPC indicators, where applicable. Ensure effective journey planning and customer visit compliance. Coordinate with supply chain to minimize out-of-stock situations and improve case-fill performance. Customer & Financial Management Develop and maintain strong relationships with key customers. Ensure effective collection performance and overdue management. Monitor customer credit limits and ensure compliance with company policies. Manage sales returns, damages, and commercial claims. Ensure effective utilization of trade investments and promotional budgets. Team Leadership & Capability Development Lead, coach, and develop the area sales team. Conduct regular field visits and on-the-job coaching. Establish clear individual KPIs and performance expectations. Identify training needs and implement capability development plans. Promote accountability, engagement, and a performance-drive",
       "url": "https://sa.linkedin.com/jobs/view/area-sales-manager-at-americana-foods-4499903602",
       "date": "2026-12-13T00:00:00.000Z",
       "dateLabel": "13 Dec 2026"
@@ -667,30 +689,8 @@
       "title": "Regional Sales Manager - Retail",
       "company": "Arrow Food Group",
       "location": "Riyadh, Saudi Arabia",
-      "description": "Regional Sales Manager - Retail opportunity at Arrow Food Group in Riyadh, Saudi Arabia.",
+      "description": "The ideal candidate is a motivated, well-organized individual who has a deep understanding of prospecting and developing strong relationships with customers. strong commercial and operational experience, proven leadership skills, and a solid track record of delivering profitable growth. Key Responsibilities :Team Leadership :Lead and inspire a regional sales team, exert confidence and ensure they hit their targets with gusto .Organize team schedules, plan visits, and strategize sales activities .Conduct regular team meetings and training sessions (and the occasional pep talk) .Key Account Management :Manage and develop relationships key accounts, ensuring top-notch service and satisfaction, nurture loyalty while optimizing customer profitability, keep hungry for more .Handle negotiations / pricing strategies, firm follow-up on commercial agreements together with payment terms, keeping a keen eye on market trends and customer needs .Request, anticipate and allocate stocks efficiently, ensuring products are always available .Customer Engagement :Identify and engage with food professionals and understand their needs and preferences .Schedule and perform product demonstrations with our culinary exper tAttend industry events and networking events to promote our brand and build relationships .Sales Strategy and Execution :Develop and implement regional sales strategies to meet and exceed sales targets .Monitor market conditions and competitor activities, adjusting strategies as needed .Coordinate with other members of the sales team and team leaders as needed to generate sales and provide excellent customer service as they would expect it .Prepare timely and detailed sales reports, present them to upper management with a smile . Qualification s:Educatio n:Preferably a bachelor’s degree in business administration, in Marketing, or related degr eeExperienc e:+10 years proven experience in sales management level, preferably in the food industr y.",
       "url": "https://sa.linkedin.com/jobs/view/regional-sales-manager-retail-at-arrow-food-group-4428598145",
-      "date": "2026-12-13T00:00:00.000Z",
-      "dateLabel": "13 Dec 2026"
-    },
-    {
-      "id": "linkedin:4499908332",
-      "source": "linkedin",
-      "title": "Sales Admin Manager",
-      "company": "Tas'Helat Marketing Co. (Fuel Stations Chain)",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Sales Admin Manager opportunity at Tas'Helat Marketing Co. (Fuel Stations Chain) in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-admin-manager-at-tas-helat-marketing-co-fuel-stations-chain-4499908332",
-      "date": "2026-12-13T00:00:00.000Z",
-      "dateLabel": "13 Dec 2026"
-    },
-    {
-      "id": "linkedin:4500928073",
-      "source": "linkedin",
-      "title": "Commercial Manager - Playpath",
-      "company": "Qiddiya | القدية",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Commercial Manager - Playpath opportunity at Qiddiya | القدية in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/commercial-manager-playpath-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4500928073",
       "date": "2026-12-13T00:00:00.000Z",
       "dateLabel": "13 Dec 2026"
     },
@@ -713,6 +713,28 @@
       "location": "Riyadh, Riyadh, Saudi Arabia",
       "description": "Training Manager opportunity at HungerStation | هنقرستيشن in Riyadh, Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/training-manager-at-hungerstation-%D9%87%D9%86%D9%82%D8%B1%D8%B3%D8%AA%D9%8A%D8%B4%D9%86-4493163741",
+      "date": "2026-12-13T00:00:00.000Z",
+      "dateLabel": "13 Dec 2026"
+    },
+    {
+      "id": "linkedin:4499908332",
+      "source": "linkedin",
+      "title": "Sales Admin Manager",
+      "company": "Tas'Helat Marketing Co. (Fuel Stations Chain)",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Sales Admin Manager opportunity at Tas'Helat Marketing Co. (Fuel Stations Chain) in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-admin-manager-at-tas-helat-marketing-co-fuel-stations-chain-4499908332",
+      "date": "2026-12-13T00:00:00.000Z",
+      "dateLabel": "13 Dec 2026"
+    },
+    {
+      "id": "linkedin:4500928073",
+      "source": "linkedin",
+      "title": "Commercial Manager - Playpath",
+      "company": "Qiddiya | القدية",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Commercial Manager - Playpath opportunity at Qiddiya | القدية in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/commercial-manager-playpath-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4500928073",
       "date": "2026-12-13T00:00:00.000Z",
       "dateLabel": "13 Dec 2026"
     },
@@ -761,13 +783,13 @@
       "dateLabel": "12 Dec 2026"
     },
     {
-      "id": "linkedin:4484951718",
+      "id": "linkedin:4467994550",
       "source": "linkedin",
-      "title": "Commercial Fleet Manager",
-      "company": "ENGIE Middle East",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Commercial Fleet Manager opportunity at ENGIE Middle East in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/commercial-fleet-manager-at-engie-middle-east-4484951718",
+      "title": "Manager, Commercial",
+      "company": "PACC Offshore Services Holdings Ltd",
+      "location": "Dammam, Eastern, Saudi Arabia",
+      "description": "Manager, Commercial opportunity at PACC Offshore Services Holdings Ltd in Dammam, Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/manager-commercial-at-pacc-offshore-services-holdings-ltd-4467994550",
       "date": "2026-12-11T00:00:00.000Z",
       "dateLabel": "11 Dec 2026"
     },
@@ -783,6 +805,17 @@
       "dateLabel": "11 Dec 2026"
     },
     {
+      "id": "linkedin:4484951718",
+      "source": "linkedin",
+      "title": "Commercial Fleet Manager",
+      "company": "ENGIE Middle East",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Commercial Fleet Manager opportunity at ENGIE Middle East in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/commercial-fleet-manager-at-engie-middle-east-4484951718",
+      "date": "2026-12-11T00:00:00.000Z",
+      "dateLabel": "11 Dec 2026"
+    },
+    {
       "id": "linkedin:4499100995",
       "source": "linkedin",
       "title": "Sales Manager (SDA / MDA)",
@@ -790,17 +823,6 @@
       "location": "Riyadh, Saudi Arabia",
       "description": "Sales Manager (SDA / MDA) opportunity at Lobo Management in Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/sales-manager-sda-mda-at-lobo-management-4499100995",
-      "date": "2026-12-11T00:00:00.000Z",
-      "dateLabel": "11 Dec 2026"
-    },
-    {
-      "id": "linkedin:4467994550",
-      "source": "linkedin",
-      "title": "Manager, Commercial",
-      "company": "PACC Offshore Services Holdings Ltd",
-      "location": "Dammam, Eastern, Saudi Arabia",
-      "description": "Manager, Commercial opportunity at PACC Offshore Services Holdings Ltd in Dammam, Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/manager-commercial-at-pacc-offshore-services-holdings-ltd-4467994550",
       "date": "2026-12-11T00:00:00.000Z",
       "dateLabel": "11 Dec 2026"
     },
@@ -860,28 +882,6 @@
       "dateLabel": "11 Dec 2026"
     },
     {
-      "id": "linkedin:4498775141",
-      "source": "linkedin",
-      "title": "Retail Manager - L'Occitane",
-      "company": "Chalhoub Group",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Retail Manager - L'Occitane opportunity at Chalhoub Group in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/retail-manager-l-occitane-at-chalhoub-group-4498775141",
-      "date": "2026-12-10T00:00:00.000Z",
-      "dateLabel": "10 Dec 2026"
-    },
-    {
-      "id": "linkedin:4491894853",
-      "source": "linkedin",
-      "title": "Channel Account Manager - Middle East",
-      "company": "Fortra",
-      "location": "Saudi Arabia",
-      "description": "Channel Account Manager - Middle East opportunity at Fortra in Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/channel-account-manager-middle-east-at-fortra-4491894853",
-      "date": "2026-12-10T00:00:00.000Z",
-      "dateLabel": "10 Dec 2026"
-    },
-    {
       "id": "linkedin:4500819023",
       "source": "linkedin",
       "title": "Key Account Manager (Retail)",
@@ -900,6 +900,28 @@
       "location": "Riyadh, Riyadh, Saudi Arabia",
       "description": "Saudi Sales Manager - Government Relations opportunity at Radisson Hotel Group in Riyadh, Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/saudi-sales-manager-government-relations-at-radisson-hotel-group-4500692469",
+      "date": "2026-12-10T00:00:00.000Z",
+      "dateLabel": "10 Dec 2026"
+    },
+    {
+      "id": "linkedin:4498775141",
+      "source": "linkedin",
+      "title": "Retail Manager - L'Occitane",
+      "company": "Chalhoub Group",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Retail Manager - L'Occitane opportunity at Chalhoub Group in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/retail-manager-l-occitane-at-chalhoub-group-4498775141",
+      "date": "2026-12-10T00:00:00.000Z",
+      "dateLabel": "10 Dec 2026"
+    },
+    {
+      "id": "linkedin:4491894853",
+      "source": "linkedin",
+      "title": "Channel Account Manager - Middle East",
+      "company": "Fortra",
+      "location": "Saudi Arabia",
+      "description": "Channel Account Manager - Middle East opportunity at Fortra in Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/channel-account-manager-middle-east-at-fortra-4491894853",
       "date": "2026-12-10T00:00:00.000Z",
       "dateLabel": "10 Dec 2026"
     },
@@ -1036,24 +1058,24 @@
       "dateLabel": "09 Dec 2026"
     },
     {
-      "id": "linkedin:4375679755",
+      "id": "linkedin:4500238566",
       "source": "linkedin",
-      "title": "Area Sales Manager",
-      "company": "Apparel Group",
-      "location": "Jiddah, Makkah, Saudi Arabia",
-      "description": "Area Sales Manager opportunity at Apparel Group in Jiddah, Makkah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/area-sales-manager-at-apparel-group-4375679755",
+      "title": "Business Development Manager- General Contracting & Construction",
+      "company": "Alqotr",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Business Development Manager- General Contracting & Construction opportunity at Alqotr in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-general-contracting-construction-at-alqotr-4500238566",
       "date": "2026-12-09T00:00:00.000Z",
       "dateLabel": "09 Dec 2026"
     },
     {
-      "id": "linkedin:4481758132",
+      "id": "linkedin:4497962705",
       "source": "linkedin",
-      "title": "Channel Team Lead - Saudi National, Hub Delivery",
-      "company": "Amazon",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Channel Team Lead - Saudi National, Hub Delivery opportunity at Amazon in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/channel-team-lead-saudi-national-hub-delivery-at-amazon-4481758132",
+      "title": "Retail Manager",
+      "company": "Confidential SemiGovernment",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "A prestigious private golf club Riyadh, is seeking an experienced and highly motivated Retail Manager to join its distinguished team. We offer an exclusive and refined environment where exceptional service, premium retail experiences, and attention to detail are at the heart of everything we do. We are looking for a results-driven retail professional with strong leadership capabilities, excellent commercial awareness, and a passion for delivering outstanding shopping experiences that reflect the club's high standards. The Retail Manager is responsible for overseeing the overall retail operations of the club's shops, ensuring efficient daily management, maximizing sales performance, maintaining appropriate stock levels, and delivering an exceptional shopping experience for members and guests. The role requires a proactive leader who can manage retail teams effectively, drive sales growth, optimize inventory, and ensure that all retail activities align with the club's standards and business objectives. Key Responsibilities Oversee and manage the daily operations of all retail outlets, ensuring smooth and efficient business operations. Develop and implement sales strategies to achieve revenue targets and improve overall retail performance. Ensure excellent customer service and a premium shopping experience for members, guests, and VIP visitors. Manage inventory levels, stock replenishment, product availability, and stock accuracy. Oversee product selection, merchandising, pricing, and visual presentation to maintain high retail standards. Monitor sales performance, analyze trends, and prepare regular sales and operational reports. Lead, supervise, and motivate the retail team, ensuring high levels of professionalism and productivity. Manage staff scheduling, training, and performance evaluations. Ensure accurate sales transactions, cash handling, and compliance with financial procedures. Coordinate with suppliers and relevant departments to ensure timely product availability and efficient procurement. Monitor operational costs and identify opportunities to improve profitability and efficiency. Handle customer feedback, complaints, and special requests professionally. Ensure compliance with company policies, operational procedures, and health and safety standards. Qualifications & Requirements Bachelor's degree or Diploma in Business Administration, Retail Management, Marketing, or a related field. 5–6 years of proven experience in retail management, preferably within luxury retail, premium lifestyle brands, sports retail, or hospitality environments. Strong",
+      "url": "https://sa.linkedin.com/jobs/view/retail-manager-at-confidential-semigovernment-4497962705",
       "date": "2026-12-09T00:00:00.000Z",
       "dateLabel": "09 Dec 2026"
     },
@@ -1080,6 +1102,17 @@
       "dateLabel": "09 Dec 2026"
     },
     {
+      "id": "linkedin:4375679755",
+      "source": "linkedin",
+      "title": "Area Sales Manager",
+      "company": "Apparel Group",
+      "location": "Jiddah, Makkah, Saudi Arabia",
+      "description": "Area Sales Manager opportunity at Apparel Group in Jiddah, Makkah, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/area-sales-manager-at-apparel-group-4375679755",
+      "date": "2026-12-09T00:00:00.000Z",
+      "dateLabel": "09 Dec 2026"
+    },
+    {
       "id": "linkedin:4492039391",
       "source": "linkedin",
       "title": "Territory Manager",
@@ -1091,13 +1124,13 @@
       "dateLabel": "09 Dec 2026"
     },
     {
-      "id": "linkedin:4497962705",
+      "id": "linkedin:4481758132",
       "source": "linkedin",
-      "title": "Retail Manager",
-      "company": "Confidential SemiGovernment",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Retail Manager opportunity at Confidential SemiGovernment in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/retail-manager-at-confidential-semigovernment-4497962705",
+      "title": "Channel Team Lead - Saudi National, Hub Delivery",
+      "company": "Amazon",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Channel Team Lead - Saudi National, Hub Delivery opportunity at Amazon in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/channel-team-lead-saudi-national-hub-delivery-at-amazon-4481758132",
       "date": "2026-12-09T00:00:00.000Z",
       "dateLabel": "09 Dec 2026"
     },
@@ -1179,17 +1212,6 @@
       "dateLabel": "09 Dec 2026"
     },
     {
-      "id": "linkedin:4500238566",
-      "source": "linkedin",
-      "title": "Business Development Manager- General Contracting & Construction",
-      "company": "Alqotr",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Business Development Manager- General Contracting & Construction opportunity at Alqotr in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-general-contracting-construction-at-alqotr-4500238566",
-      "date": "2026-12-09T00:00:00.000Z",
-      "dateLabel": "09 Dec 2026"
-    },
-    {
       "id": "linkedin:4483621774",
       "source": "linkedin",
       "title": "Business Development Manager - Saudi National",
@@ -1256,13 +1278,35 @@
       "dateLabel": "09 Dec 2026"
     },
     {
-      "id": "linkedin:4497481262",
+      "id": "linkedin:4497401632",
       "source": "linkedin",
-      "title": "Area Manager",
-      "company": "Confidential",
+      "title": "Sales Manager",
+      "company": "Ruijie Networks",
       "location": "Riyadh, Saudi Arabia",
-      "description": "Area Manager – Fuel Stations Locations: Riyadh, Jazan, Jeddah, and Dammam. We are looking for an Area Manager to join our team. The ideal candidate should have experience in fuel station operations, managing multiple locations, leading operational teams, and achieving operational and financial targets. Key Responsibilities: Oversee the daily operations of fuel stations within the assigned area. Ensure compliance with company policies, operational standards, and health and safety regulations. Monitor station performance, sales, profitability, and operational KPIs. Supervise and support station supervisors and operational teams. Conduct regular field visits to ensure operational efficiency and service quality. Monitor fuel inventory, stock levels, and supply availability. Manage operational expenses and implement cost-control measures. Ensure high standards of customer service and resolve operational issues. Coordinate with relevant departments regarding maintenance, staffing, and operational requirements. Prepare periodic reports on station performance and operational activities. Identify opportunities to improve operational efficiency and increase revenue. Requirements: Bachelor's degree in Business Administration, Management, or a related field. Previous experience in fuel station operations and multi-site management. Strong leadership, communication, and problem-solving skills. Good knowledge of fuel station operations and safety standards. Ability to manage multiple locations and achieve operational targets. Proficiency in Microsoft Office and operational reporting. Valid driving license and willingness to travel within the assigned area.",
-      "url": "https://sa.linkedin.com/jobs/view/area-manager-at-confidential-4497481262",
+      "description": "Sales Manager opportunity at Ruijie Networks in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-ruijie-networks-4497401632",
+      "date": "2026-12-08T00:00:00.000Z",
+      "dateLabel": "08 Dec 2026"
+    },
+    {
+      "id": "linkedin:4489781894",
+      "source": "linkedin",
+      "title": "Senior Regional Commercial Manager - Saudi Arabia",
+      "company": "MoneyGram",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Senior Regional Commercial Manager - Saudi Arabia opportunity at MoneyGram in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/senior-regional-commercial-manager-saudi-arabia-at-moneygram-4489781894",
+      "date": "2026-12-08T00:00:00.000Z",
+      "dateLabel": "08 Dec 2026"
+    },
+    {
+      "id": "linkedin:4375680779",
+      "source": "linkedin",
+      "title": "Store Manager",
+      "company": "Apparel Group",
+      "location": "Jiddah, Makkah, Saudi Arabia",
+      "description": "Store Manager opportunity at Apparel Group in Jiddah, Makkah, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/store-manager-at-apparel-group-4375680779",
       "date": "2026-12-08T00:00:00.000Z",
       "dateLabel": "08 Dec 2026"
     },
@@ -1272,19 +1316,19 @@
       "title": "Area Manager",
       "company": "NICE ONE | نايس ون",
       "location": "Jiddah, Makkah, Saudi Arabia",
-      "description": "Job Summary: We are seeking a results-driven Area Manager to oversee operations across multiple locations. The successful candidate will lead and support local teams, monitor performance, maintain consistent standards, and help achieve business goals. This role requires strong leadership, communication, and organizational skills, along with the ability to use performance data to identify opportunities and address operational challenges. Key Responsibilities Multi-Location Operations: Oversee the day-to-day operations of assigned locations and help ensure consistent execution of company procedures and service standards. Team Leadership: Lead, coach, and support location managers and team members, setting clear expectations and promoting accountability. Performance Management: Monitor key performance indicators, sales results, and operational metrics across locations; identify trends and recommend appropriate actions. Business Goals: Develop and implement plans to achieve area-level targets, improve results, and support broader company priorities. Location Visits: Conduct regular site visits to assess operations, provide feedback, recognize effective practices, and follow up on improvement opportunities. Operational Standards: Help maintain consistent standards for customer service, product or service delivery, cleanliness, and location presentation. Customer Experience: Review customer feedback and escalated concerns, support timely resolution, and identify ways to improve customer satisfaction. Staffing and Development: Work with location managers on staffing needs, onboarding, training, performance reviews, and employee development. Budget and Cost Management: Monitor location budgets and expenses, identify cost-control opportunities, and support responsible use of company resources. Reporting: Prepare and share accurate updates on area performance, operational issues, staffing, and progress against business goals. Policy and Compliance: Ensure teams follow company policies and applicable health, safety, employment, and operational requirements. Cross-Functional Collaboration: Partner with departments such as human resources, finance, sales, and operations to resolve issues and support area objectives. Continuous Improvement: Identify process improvements, share effective practices across locations, and support the implementation of approved changes. Skills And Qualifications Experience: Previous experience in operations, multi-unit management, retail management, or a related field is preferred. Leadership: Demonstrated ability to lead, coach, and motiv",
+      "description": "Area Manager opportunity at NICE ONE | نايس ون in Jiddah, Makkah, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/area-manager-at-nice-one-%D9%86%D8%A7%D9%8A%D8%B3-%D9%88%D9%86-4499040961",
       "date": "2026-12-08T00:00:00.000Z",
       "dateLabel": "08 Dec 2026"
     },
     {
-      "id": "linkedin:4489748602",
+      "id": "linkedin:4497481262",
       "source": "linkedin",
-      "title": "Retail Manager - Guess - Riyadh",
-      "company": "Chalhoub Group",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Retail Manager - Guess - Riyadh opportunity at Chalhoub Group in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/retail-manager-guess-riyadh-at-chalhoub-group-4489748602",
+      "title": "Area Manager",
+      "company": "Confidential",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Area Manager opportunity at Confidential in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/area-manager-at-confidential-4497481262",
       "date": "2026-12-08T00:00:00.000Z",
       "dateLabel": "08 Dec 2026"
     },
@@ -1300,13 +1344,24 @@
       "dateLabel": "08 Dec 2026"
     },
     {
-      "id": "linkedin:4489781894",
+      "id": "linkedin:4499834969",
       "source": "linkedin",
-      "title": "Senior Regional Commercial Manager - Saudi Arabia",
-      "company": "MoneyGram",
+      "title": "Area Manager Cargo - Middle East and Levant",
+      "company": "Etihad",
       "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Senior Regional Commercial Manager - Saudi Arabia opportunity at MoneyGram in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/senior-regional-commercial-manager-saudi-arabia-at-moneygram-4489781894",
+      "description": "Area Manager Cargo - Middle East and Levant opportunity at Etihad in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/area-manager-cargo-middle-east-and-levant-at-etihad-4499834969",
+      "date": "2026-12-08T00:00:00.000Z",
+      "dateLabel": "08 Dec 2026"
+    },
+    {
+      "id": "linkedin:4489748602",
+      "source": "linkedin",
+      "title": "Retail Manager - Guess - Riyadh",
+      "company": "Chalhoub Group",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Retail Manager - Guess - Riyadh opportunity at Chalhoub Group in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/retail-manager-guess-riyadh-at-chalhoub-group-4489748602",
       "date": "2026-12-08T00:00:00.000Z",
       "dateLabel": "08 Dec 2026"
     },
@@ -1329,39 +1384,6 @@
       "location": "Riyadh, Riyadh, Saudi Arabia",
       "description": "Retail Supervisor opportunity at SEPHORA in Riyadh, Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/retail-supervisor-at-sephora-4497415167",
-      "date": "2026-12-08T00:00:00.000Z",
-      "dateLabel": "08 Dec 2026"
-    },
-    {
-      "id": "linkedin:4499834969",
-      "source": "linkedin",
-      "title": "Area Manager Cargo - Middle East and Levant",
-      "company": "Etihad",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Area Manager Cargo - Middle East and Levant opportunity at Etihad in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/area-manager-cargo-middle-east-and-levant-at-etihad-4499834969",
-      "date": "2026-12-08T00:00:00.000Z",
-      "dateLabel": "08 Dec 2026"
-    },
-    {
-      "id": "linkedin:4497401632",
-      "source": "linkedin",
-      "title": "Sales Manager",
-      "company": "Ruijie Networks",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Sales Manager opportunity at Ruijie Networks in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-ruijie-networks-4497401632",
-      "date": "2026-12-08T00:00:00.000Z",
-      "dateLabel": "08 Dec 2026"
-    },
-    {
-      "id": "linkedin:4375680779",
-      "source": "linkedin",
-      "title": "Store Manager",
-      "company": "Apparel Group",
-      "location": "Jiddah, Makkah, Saudi Arabia",
-      "description": "Store Manager opportunity at Apparel Group in Jiddah, Makkah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/store-manager-at-apparel-group-4375680779",
       "date": "2026-12-08T00:00:00.000Z",
       "dateLabel": "08 Dec 2026"
     },
@@ -1520,12 +1542,23 @@
       "dateLabel": "08 Dec 2026"
     },
     {
+      "id": "linkedin:4498075843",
+      "source": "linkedin",
+      "title": "Business Development & Client Service Manager - Food Division",
+      "company": "ALS Arabia",
+      "location": "Dammam, Eastern, Saudi Arabia",
+      "description": "Qualification and experience: Bachelor’s degree in food science, Food Technology, Microbiology, Chemistry, or a related discipline. Master's degree or relevant professional qualifications would be an advantage. Minimum 8–10 years of relevant experience in business development, sales, or client relationship management. Previous experience in food testing laboratories, inspection, certification, or laboratory services is highly preferred. Proven track record in achieving sales targets and developing new business opportunities. experience managing strategic accounts and major corporate clients. Strong understanding of the Saudi food industry and market landscape. Required skills and competencies Excellent business development and negotiation skills. Strong client relationship management and communication skills. Commercial awareness and strategic thinking. Strong leadership and team management capabilities. Ability to identify business opportunities and convert prospects into long-term clients. Excellent presentation and proposal development skills. Strong analytical, reporting, and forecasting capabilities. Proficiency in Microsoft Office and CRM systems. Key responsibilities Business Development & Revenue Growth Develop and implement business development strategies to expand the Food Division's market presence. Identify and pursue new business opportunities across food manufacturing, food processing, hospitality, catering, retail, and related industries. Build and maintain strong relationships with potential and existing clients. Identify new market segments and opportunities for expanding laboratory testing services. Achieve assigned sales targets, revenue objectives, and business growth KPIs. Prepare commercial proposals, quotations, and service agreements. Monitor market trends, competitors, and customer requirements. Client Relationship Management Manage key client accounts and ensure high levels of customer satisfaction. Act as the primary point of contact for major clients and strategic accounts. Maintain regular communication with clients to understand their needs and expectations. Handle client complaints, escalations, and service-related concerns in coordination with relevant departments. Ensure timely follow-up on quotations, contracts, service requests, and client feedback. Develop long-term client partnerships and improve customer retention. Operational & Technical Coordination Coordinate with laboratory operations to ensure services meet client expectations and agreed timelines. Work closely with laboratory management to identify opportunitie",
+      "url": "https://sa.linkedin.com/jobs/view/business-development-client-service-manager-food-division-at-als-arabia-4498075843",
+      "date": "2026-12-07T00:00:00.000Z",
+      "dateLabel": "07 Dec 2026"
+    },
+    {
       "id": "linkedin:4498639776",
       "source": "linkedin",
       "title": "Sales Associate - Khobar & Dammam",
       "company": "H. M. Al Rugaib & Sons Trading Co. - شركة حمد محمد الرقيب و أولاده التجارية",
       "location": "Al Khobar, Eastern, Saudi Arabia",
-      "description": "الهدف الوظيفي قيادة فريق المبيعات داخل المعرض لتحقيق الأهداف البيعية الشهرية والسنوية، وتقديم تجربة عملاء مميزة، وضمان تطبيق معايير العرض والتشغيل الخاصة بالعلامة التجارية، مع متابعة مؤشرات الأداء وتحسين نتائج المبيعات بشكل مستمر. المسؤوليات الرئيسية الإشراف اليومي على فريق المبيعات وتوزيع المهام ومتابعة الأداء. تحقيق أهداف المبيعات والربحية ومؤشرات الأداء المعتمدة. متابعة حركة العملاء داخل المعرض وضمان تقديم خدمة احترافية. تدريب وتوجيه فريق المبيعات على مهارات البيع وخدمة العملاء ومنتجات الأثاث. إعداد الجداول اليومية وتنظيم أوقات العمل والإجازات. متابعة العروض الترويجية وضمان تطبيقها بالشكل الصحيح داخل المعرض. مراقبة عرض المنتجات والتأكد من الالتزام بمعايير العرض البصري. معالجة شكاوى العملاء وحل المشكلات بما يحقق رضا العميل. متابعة المخزون والتنسيق مع المستودعات لتوفير المنتجات المطلوبة. إعداد التقارير الدورية الخاصة بالمبيعات والإنجازات والتحديات ورفعها للإدارة. متابعة المنافسين والسوق واقتراح المبادرات التي تساهم في زيادة المبيعات. المؤهلات المطلوبة دبلوم أو بكالوريوس في إدارة الأعمال أو التسويق أو تخصص ذي صلة. خبرة لا تقل عن 3 سنوات في المبيعات، منها سنة واحدة على الأقل في منصب إشرافي. يفضل وجود خبرة في قطاع الأثاث أو التجزئة. إجادة استخدام برامج Microsoft Office وأنظمة نقاط البيع (POS). المهارات المطلوبة مهارات قيادية وإدارة فرق العمل. مهارات البيع والتفاوض والإقناع. القدرة على تحليل مؤشرات الأداء والمبيعات. مهارات ممتازة في خدمة العملاء وحل المشكلات. مهارات التواصل الفعال باللغتين العربية والإنجليزية. القدرة على العمل تحت الضغط وتحقيق المستهدفات البيعية.",
+      "description": "Sales Associate - Khobar & Dammam opportunity at H. M. Al Rugaib & Sons Trading Co. - شركة حمد محمد الرقيب و أولاده التجارية in Al Khobar, Eastern, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/sales-associate-khobar-dammam-at-h-m-al-rugaib-sons-trading-co-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AD%D9%85%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D9%8A%D8%A8-%D9%88-%D8%A3%D9%88%D9%84%D8%A7%D8%AF%D9%87-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-4498639776",
       "date": "2026-12-07T00:00:00.000Z",
       "dateLabel": "07 Dec 2026"
@@ -1536,7 +1569,7 @@
       "title": "Organizational Development Manager",
       "company": "Confidential Company",
       "location": "Riyadh, Saudi Arabia",
-      "description": "Job Summary We are seeking an experienced Organization Development Manager to lead and drive organizational development initiatives, enhance organizational effectiveness, and support business growth through strategic workforce planning, organizational design, and performance management. The successful candidate will play a key role in developing organizational structures, improving business processes, and implementing initiatives that align the organization's capabilities with its strategic objectives. Key Responsibilities Develop and implement organizational development strategies aligned with business objectives. Design, review, and maintain organizational structures, job titles, and reporting lines. Lead workforce planning initiatives to ensure optimal resource allocation across departments. Develop and update job descriptions, job specifications, and job evaluation frameworks. Lead organizational design and restructuring initiatives to improve operational efficiency. Develop and implement performance management systems, including KPIs and performance evaluation processes. Identify organizational gaps and recommend solutions to improve effectiveness and productivity. Lead change management initiatives and support business transformation projects. Develop competency frameworks, career development paths, and succession planning initiatives. Review and improve HR policies, procedures, and organizational processes. Collaborate with senior management and department heads to identify organizational needs and development opportunities. Monitor OD initiatives and prepare reports on organizational effectiveness and progress. Qualifications & Requirements Bachelor's degree in Human Resources, Business Administration, Organizational Development, or a related field. Minimum 7–9 years of relevant experience in Human Resources or Organization Development. Proven experience in organizational design, organizational restructuring, and workforce planning. Strong experience in developing and maintaining organizational structures and job descriptions. Hands-on experience in performance management systems, KPIs, and competency frameworks. Knowledge of change management, succession planning, and talent development. Strong understanding of HR policies, procedures, and organizational effectiveness. Excellent analytical, problem-solving, and stakeholder management skills. Strong communication and leadership capabilities. Advanced proficiency in Microsoft Excel and PowerPoint. Preferred Experience Previous experience in industrial, manufacturing, engineering, or project-based ",
+      "description": "Organizational Development Manager opportunity at Confidential Company in Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/organizational-development-manager-at-confidential-company-4496485024",
       "date": "2026-12-07T00:00:00.000Z",
       "dateLabel": "07 Dec 2026"
@@ -1560,17 +1593,6 @@
       "location": "Riyadh, Riyadh, Saudi Arabia",
       "description": "Territory Ecosystem Manager Expert - AI Expertise opportunity at SAP in Riyadh, Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/territory-ecosystem-manager-expert-ai-expertise-at-sap-4489747491",
-      "date": "2026-12-07T00:00:00.000Z",
-      "dateLabel": "07 Dec 2026"
-    },
-    {
-      "id": "linkedin:4498075843",
-      "source": "linkedin",
-      "title": "Business Development & Client Service Manager - Food Division",
-      "company": "ALS Arabia",
-      "location": "Dammam, Eastern, Saudi Arabia",
-      "description": "Business Development & Client Service Manager - Food Division opportunity at ALS Arabia in Dammam, Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/business-development-client-service-manager-food-division-at-als-arabia-4498075843",
       "date": "2026-12-07T00:00:00.000Z",
       "dateLabel": "07 Dec 2026"
     },
@@ -1674,6 +1696,39 @@
       "dateLabel": "07 Dec 2026"
     },
     {
+      "id": "linkedin:4496409070",
+      "source": "linkedin",
+      "title": "Sales Manager",
+      "company": "FUTURE CONNECT",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Sales Manager – Deposits | Investment & Financial Services Location: Riyadh, Saudi Arabia About the Company A well-established investment and financial services company in Saudi Arabia, offering a range of financial solutions and investment opportunities to its clients. Job Overview We are seeking an experienced Sales Manager – Deposits to lead deposit acquisition and growth initiatives. The role focuses on attracting new corporate and individual clients, building strong business relationships, and leading the sales team to achieve deposit growth targets. Key Responsibilities Develop and implement sales strategies to attract new deposits and achieve business targets. Identify and acquire new corporate and individual clients. Build and maintain strong relationships with key clients and business partners. Lead, coach, and manage the deposits sales team to achieve performance targets. Identify new business opportunities and develop effective client acquisition channels. Manage existing client relationships and strengthen retention. Monitor market trends and identify opportunities for deposit growth. Prepare regular sales reports and monitor team performance. Requirements Bachelor's degree in Business Administration, Finance, Banking, or a related field. 8+ years of relevant experience in banking or financial services. Proven experience in deposit mobilization, liability sales, or corporate deposits. Previous experience managing and leading a sales team. Strong network of corporate clients and business relationships. Excellent negotiation, communication, and business development skills. Good understanding of banking products and financial markets.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-future-connect-4496409070",
+      "date": "2026-12-06T00:00:00.000Z",
+      "dateLabel": "06 Dec 2026"
+    },
+    {
+      "id": "linkedin:4375683695",
+      "source": "linkedin",
+      "title": "Store Manager",
+      "company": "Apparel Group",
+      "location": "Dammam, Eastern, Saudi Arabia",
+      "description": "Position Objective Responsible for overseeing and managing the daily operations of the store, ensuring a seamless and positive shopping experience for customers, maintaining store standards, achieving financial targets and relaying feedback about customers and products to relevant role holders. This role requires a strong blend of leadership, organizational skills, and a deep understanding of the fashion retail market. Financial Key Responsibility: To drive the store team to achieve the store target and store KPIs. To ensure store shrinkage to be less than 0.2% of the cost of sale. Process To conduct regular financial and stock audits. To regularly update track and communicate the store dashboard. To maintain the VM standards in the store. To maintain the employee records.(Leave Management, Passport, Performance and conduct History, roster management) Oversee day-to-day store operations, including opening and closing procedures. Set and achieve sales targets, monitor KPIs, and analyze sales performance to identify areas for improvement. Conduct regular team meetings to communicate goals, performance expectations, and provide constructive feedback. Implement and enforce company policies and procedures to ensure compliance. Communicate regularly with higher management, providing updates on store performance, challenges, and opportunities. Develop and implement action plans based on performance metrics to drive results. Maintaining the back store operation and replenishment of the merchandise. Implement and enforce security measures to prevent theft and ensure the safety of both customers and employees. Recruit, train, and develop a high-performing sales team. Monitor and manage store expenses, budgets, and financial goals. Customer To drive the store team to achieve club apparel, NPS and DSES goals. To maintain a relationship with the mall management. To effectively communicate with the office back-end team regarding store-related activities. Address customer inquiries and concerns promptly, striving to exceed customer expectations. To manage people in regards with performance and conduct of store employees. Learning To constantly upgrade the skills of self and team and create a pipeline of future store managers Identifying the learning gaps of the team and creating a process to address the same. Conduct training sessions for new hires and ongoing product knowledge sessions for the team. Desired Experience The ideal Store Manager in a retail company should have 5+ years of progressive experience in customer centric role with strong management experience, l",
+      "url": "https://sa.linkedin.com/jobs/view/store-manager-at-apparel-group-4375683695",
+      "date": "2026-12-06T00:00:00.000Z",
+      "dateLabel": "06 Dec 2026"
+    },
+    {
+      "id": "linkedin:4496401220",
+      "source": "linkedin",
+      "title": "HR Strategy & Organizational Development Manager",
+      "company": "Confidential Semi-Government",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "HR Strategy & Organizational Development Manager opportunity at Confidential Semi-Government in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/hr-strategy-organizational-development-manager-at-confidential-semi-government-4496401220",
+      "date": "2026-12-06T00:00:00.000Z",
+      "dateLabel": "06 Dec 2026"
+    },
+    {
       "id": "linkedin:4496183903",
       "source": "linkedin",
       "title": "Zonal Sales Manager",
@@ -1696,17 +1751,6 @@
       "dateLabel": "06 Dec 2026"
     },
     {
-      "id": "linkedin:4496409070",
-      "source": "linkedin",
-      "title": "Sales Manager",
-      "company": "FUTURE CONNECT",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Sales Manager – Deposits | Investment & Financial Services Location: Riyadh, Saudi Arabia About the Company A well-established investment and financial services company in Saudi Arabia, offering a range of financial solutions and investment opportunities to its clients. Job Overview We are seeking an experienced Sales Manager – Deposits to lead deposit acquisition and growth initiatives. The role focuses on attracting new corporate and individual clients, building strong business relationships, and leading the sales team to achieve deposit growth targets. Key Responsibilities Develop and implement sales strategies to attract new deposits and achieve business targets. Identify and acquire new corporate and individual clients. Build and maintain strong relationships with key clients and business partners. Lead, coach, and manage the deposits sales team to achieve performance targets. Identify new business opportunities and develop effective client acquisition channels. Manage existing client relationships and strengthen retention. Monitor market trends and identify opportunities for deposit growth. Prepare regular sales reports and monitor team performance. Requirements Bachelor's degree in Business Administration, Finance, Banking, or a related field. 8+ years of relevant experience in banking or financial services. Proven experience in deposit mobilization, liability sales, or corporate deposits. Previous experience managing and leading a sales team. Strong network of corporate clients and business relationships. Excellent negotiation, communication, and business development skills. Good understanding of banking products and financial markets.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-future-connect-4496409070",
-      "date": "2026-12-06T00:00:00.000Z",
-      "dateLabel": "06 Dec 2026"
-    },
-    {
       "id": "linkedin:4496196426",
       "source": "linkedin",
       "title": "Commercial Manager",
@@ -1725,28 +1769,6 @@
       "location": "Jiddah, Makkah, Saudi Arabia",
       "description": "Sales Associate - Jeddah opportunity at H. M. Al Rugaib & Sons Trading Co. - شركة حمد محمد الرقيب و أولاده التجارية in Jiddah, Makkah, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/sales-associate-jeddah-at-h-m-al-rugaib-sons-trading-co-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AD%D9%85%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D9%8A%D8%A8-%D9%88-%D8%A3%D9%88%D9%84%D8%A7%D8%AF%D9%87-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-4497799495",
-      "date": "2026-12-06T00:00:00.000Z",
-      "dateLabel": "06 Dec 2026"
-    },
-    {
-      "id": "linkedin:4496401220",
-      "source": "linkedin",
-      "title": "HR Strategy & Organizational Development Manager",
-      "company": "Confidential Semi-Government",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "About the Role A leading diversified organization is seeking an experienced HR Strategy & Organizational Development Manager to lead the development and execution of HR strategies, organizational development initiatives, and workforce effectiveness programs across the Group. The role will drive organizational design, workforce planning, performance management, talent development, learning, and organizational culture initiatives, ensuring alignment between HR priorities and the Group’s strategic objectives. The successful candidate will play a key role in strengthening organizational capabilities, enhancing workforce effectiveness, and supporting business transformation through integrated people strategies and data-driven decision-making. Key Responsibilities 1. HR Strategy & Organizational Development Develop and implement HR strategies and organizational development initiatives aligned with the Group’s business objectives. Lead organizational design, structure reviews, job architecture, and position management initiatives. Oversee workforce planning, manpower budgeting, and organizational effectiveness assessments. Drive organizational change initiatives and ensure effective governance of structural changes. 2. Workforce Planning & Organization Design Oversee workforce planning activities, ensuring alignment between business requirements, approved manpower budgets, and organizational structures. Lead job evaluation, job descriptions, position control, and organizational data governance. Provide workforce analytics and insights to support strategic business decisions. 3. Performance & Talent Management Lead the development and implementation of the Group’s performance management framework. Oversee performance cycles, KPI governance, performance calibration, and reporting. Drive talent management, succession planning, talent reviews, and high-potential employee development. Support leadership development and critical-position succession initiatives. 4. Learning & Organizational Culture Lead the Group’s learning and development strategy and annual training plans. Oversee training needs analysis, learning programs, and training effectiveness measurement. Drive organizational culture, employee engagement, and behavioral transformation initiatives. Establish strategic partnerships with relevant training institutions and external development providers. 5. Governance, Analytics & Transformation Establish effective governance, policies, procedures, and performance measures across assigned functions. Develop management dashboards and periodic reports to monitor H",
-      "url": "https://sa.linkedin.com/jobs/view/hr-strategy-organizational-development-manager-at-confidential-semi-government-4496401220",
-      "date": "2026-12-06T00:00:00.000Z",
-      "dateLabel": "06 Dec 2026"
-    },
-    {
-      "id": "linkedin:4375683695",
-      "source": "linkedin",
-      "title": "Store Manager",
-      "company": "Apparel Group",
-      "location": "Dammam, Eastern, Saudi Arabia",
-      "description": "Store Manager opportunity at Apparel Group in Dammam, Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/store-manager-at-apparel-group-4375683695",
       "date": "2026-12-06T00:00:00.000Z",
       "dateLabel": "06 Dec 2026"
     },
@@ -1844,8 +1866,30 @@
       "title": "Regional Sales Manager",
       "company": "Baazeem Trading Company",
       "location": "Riyadh, Saudi Arabia",
-      "description": "Regional Sales Manager opportunity at Baazeem Trading Company in Riyadh, Saudi Arabia.",
+      "description": "About the Company We are seeking an experienced Regional Sales Manager to lead and grow our sales operations across the assigned region. The successful candidate will be responsible for driving sales performance, developing high-performing sales teams, expanding market coverage, and building strong relationships with key customers across Retail, Wholesale, Discount, and Modern Trade channels. About the Role The Regional Sales Manager will oversee the sales operations in Saudi Arabia, focusing on achieving sales and profitability targets while fostering a high-performing sales team. Responsibilities Lead, coach, and develop the regional sales team to achieve sales and profitability targets. Develop and execute regional sales strategies aligned with company objectives. Drive sales growth across Retail, Wholesale, Discount, and Modern Trade channels. Build and maintain strong relationships with key customers, distributors, and major accounts. Identify new business opportunities and expand market coverage within the assigned region. Monitor sales performance, KPIs, and market trends, taking corrective actions when required. Coordinate with Category, Trade Marketing, Supply Chain, and Finance teams to ensure effective execution. Conduct regular field visits to support the sales team, evaluate execution, and strengthen customer relationships. Prepare accurate sales forecasts, budgets, and performance reports. Monitor competitor activities, pricing, promotions, and market developments to identify growth opportunities. Ensure compliance with company policies and sales standards. Qualifications Bachelor's degree in Business Administration, Marketing, or a related field. 7–10 years of FMCG sales experience, including at least 3 years in a Regional Sales Manager or similar leadership role. Proven experience managing sales teams across Retail, Wholesale, Discount, and Modern Trade channels. Strong knowledge of the Saudi FMCG market and distribution network. Demonstrated ability to develop and execute successful sales strategies. Excellent leadership, coaching, and team development skills. Strong negotiation, analytical, and problem-solving abilities. Excellent communication and presentation skills in English (Arabic is an advantage). Proficiency in Microsoft Office and sales reporting systems. Valid Saudi driving license and willingness to travel frequently within the assigned region. Required Skills Leadership and team development Sales strategy execution Market analysis and growth identification Strong communication skills Preferred Skills Proficiency in Arabic Ex",
       "url": "https://sa.linkedin.com/jobs/view/regional-sales-manager-at-baazeem-trading-company-4498884914",
+      "date": "2026-12-05T00:00:00.000Z",
+      "dateLabel": "05 Dec 2026"
+    },
+    {
+      "id": "linkedin:4496176232",
+      "source": "linkedin",
+      "title": "Area Manager",
+      "company": "iHR (International Human Resources)",
+      "location": "Yanbu, Al Madinah, Saudi Arabia",
+      "description": "Area Manager opportunity at iHR (International Human Resources) in Yanbu, Al Madinah, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/area-manager-at-ihr-international-human-resources-4496176232",
+      "date": "2026-12-05T00:00:00.000Z",
+      "dateLabel": "05 Dec 2026"
+    },
+    {
+      "id": "linkedin:4482369476",
+      "source": "linkedin",
+      "title": "Territory Manager, Joint Replacement, Central Region (Riyadh)",
+      "company": "Stryker",
+      "location": "Riyadh Region",
+      "description": "Territory Manager, Joint Replacement, Central Region (Riyadh) opportunity at Stryker in Riyadh Region.",
+      "url": "https://sa.linkedin.com/jobs/view/territory-manager-joint-replacement-central-region-riyadh-at-stryker-4482369476",
       "date": "2026-12-05T00:00:00.000Z",
       "dateLabel": "05 Dec 2026"
     },
@@ -1868,17 +1912,6 @@
       "location": "Dammam, Eastern, Saudi Arabia",
       "description": "About Us Eaton is a power management company where we provide energy-efficient solutions that help our customers effectively manage electrical, hydraulic and mechanical power more efficiently, safely and sustainably. Eaton is dedicated to improving the quality of life and the environment through the use of power management technology and services. Eaton has approximately 96,000 employees and sells products to customers in more than 175 countries. We are looking for a Sales Manager to join our GEIS Sales team in Saudi Arabia, responsible for driving specification and sales of the Eaton Crouse-Hinds and Eaton B-Line portfolios across the Commercial, Data Center, Industrial, and Oil & Gas segments , while providing end-user support and product presentations. What You’ll Do Identify and develop local upgrade and replacement opportunities, including the conversion of conventional lighting systems to LED lighting solutions. Drive project specifications with EPCs for projects in KSA by promoting and specifying ECH and B-Line products, including LED solutions, influencing specifications in favor of Eaton’s product portfolio, and ensuring SSS design specifications for cable tray systems. Provide basic engineering support to qualify project opportunities, and closely coordinate with the Crouse-Hinds and B-Line application teams to deliver the most cost-effective and technically optimized solutions to customers. Own and manage customer inquiries, both technically and commercially, from initial receipt through successful order conversion. Understand, evaluate, and prepare customer offers, covering both technical scope and commercial terms. Review and assess technical specifications and Bills of Quantities (BOQs) to determine the most suitable product offerings. Leverage Eaton’s cross-selling capabilities to maximize overall Eaton product penetration across projects. Lead and negotiate project offers to improve win rates and maximize conversion. Ensure timely order execution by proactively managing customer expectations and maintaining high levels of customer satisfaction. Achieve assigned profit plan and individual quarterly targets to support overall annual business objectives. Organize and conduct technical days, seminars, webinars, and “lunch and learn” sessions with end users in the Oil & Gas market and consultants in the commercial market Drive sales and specification of ECH and EBL products within the Data Center market, targeting hyperscale, colocation, and enterprise data center projects across KSA. Engage with Data Center owners, consultants, EPCs, and syst",
       "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-eaton-4498886802",
-      "date": "2026-12-05T00:00:00.000Z",
-      "dateLabel": "05 Dec 2026"
-    },
-    {
-      "id": "linkedin:4496176232",
-      "source": "linkedin",
-      "title": "Area Manager",
-      "company": "iHR (International Human Resources)",
-      "location": "Yanbu, Al Madinah, Saudi Arabia",
-      "description": "Area Manager opportunity at iHR (International Human Resources) in Yanbu, Al Madinah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/area-manager-at-ihr-international-human-resources-4496176232",
       "date": "2026-12-05T00:00:00.000Z",
       "dateLabel": "05 Dec 2026"
     },
@@ -1923,17 +1956,6 @@
       "location": "Riyadh, Saudi Arabia",
       "description": "نبذة عن العميل شركة تعمل في السوق السعودي، ومتخصصة في حلول الأبواب الأوتوماتيكية، وتقدم مجموعة متنوعة من المنتجات والخدمات التي تشمل بيع الأبواب وتركيبها وصيانتها. نبذة عن الدور الوظيفي يتولى مدير قسم الأبواب مسؤولية قيادة وإدارة قسم الأبواب الأوتوماتيكية، والإشراف على أنشطة المبيعات وعمليات التركيب والصيانة، والعمل على تحقيق الأهداف التجارية والتشغيلية للقسم، وضمان جودة الخدمات ورضا العملاء. المهام والمسؤوليات قيادة فريق المبيعات ومتابعة أدائه لضمان تحقيق المستهدفات البيعية، ومعالجة التحديات التشغيلية التي تؤثر على الأداء. تدريب وتطوير مندوبي المبيعات على منتجات الأبواب الأوتوماتيكية، بما يشمل المواصفات الفنية والمقاسات ومتطلبات التركيب وخدمات الصيانة. الإشراف على عمليات تركيب الأبواب وصيانتها، وضمان جودة الخدمات وكفاءة العمليات ورضا العملاء. متابعة تطورات السوق وتحديد المنتجات الجديدة والفرص التجارية في قطاع الأبواب. تحليل أوضاع السوق وسلوك العملاء الشرائي ومستويات الطلب على مختلف أنواع الأبواب. إعداد ومراجعة التقارير الدورية المتعلقة بالمبيعات والتركيب والصيانة وتحليل السوق. المتطلبات خبرة مثبتة في إدارة المبيعات ضمن قطاع الأبواب، ويفضل الأبواب الأوتوماتيكية. معرفة فنية وتجارية قوية بمنتجات الأبواب ومواصفاتها وطرق تركيبها وصيانتها. فهم جيد لمجموعة منتجات الشركة والمنتجات المنافسة في السوق. معرفة جيدة بحركة السوق والمنافسين وسلوك العملاء الشرائي. القدرة على إدارة فرق المبيعات وتطوير الاستراتيجيات البيعية وتحقيق مستهدفات الإيرادات. مهارات قوية في التحليل وإعداد التقارير والقيادة والتواصل. القدرة على تحديد الفرص السوقية وتطوير المبادرات التي تسهم في زيادة المبيعات والحصة السوقية.",
       "url": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%E2%80%93-%D8%A7%D9%84%D8%A3%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D9%88%D8%AA%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D9%83%D9%8A%D8%A9-at-ihr-international-human-resources-4496167833",
-      "date": "2026-12-05T00:00:00.000Z",
-      "dateLabel": "05 Dec 2026"
-    },
-    {
-      "id": "linkedin:4482369476",
-      "source": "linkedin",
-      "title": "Territory Manager, Joint Replacement, Central Region (Riyadh)",
-      "company": "Stryker",
-      "location": "Riyadh Region",
-      "description": "Territory Manager, Joint Replacement, Central Region (Riyadh) opportunity at Stryker in Riyadh Region.",
-      "url": "https://sa.linkedin.com/jobs/view/territory-manager-joint-replacement-central-region-riyadh-at-stryker-4482369476",
       "date": "2026-12-05T00:00:00.000Z",
       "dateLabel": "05 Dec 2026"
     },
@@ -2037,6 +2059,17 @@
       "dateLabel": "03 Dec 2026"
     },
     {
+      "id": "linkedin:4478692251",
+      "source": "linkedin",
+      "title": "Store Manager",
+      "company": "Majid Al Futtaim",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "description": "Store Manager opportunity at Majid Al Futtaim in Jeddah, Makkah, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/store-manager-at-majid-al-futtaim-4478692251",
+      "date": "2026-12-03T00:00:00.000Z",
+      "dateLabel": "03 Dec 2026"
+    },
+    {
       "id": "linkedin:4498156981",
       "source": "linkedin",
       "title": "Channels Activations Lead",
@@ -2044,6 +2077,17 @@
       "location": "Riyadh, Riyadh, Saudi Arabia",
       "description": "Channels Activations Lead opportunity at Badael Company in Riyadh, Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/channels-activations-lead-at-badael-company-4498156981",
+      "date": "2026-12-03T00:00:00.000Z",
+      "dateLabel": "03 Dec 2026"
+    },
+    {
+      "id": "linkedin:4472764600",
+      "source": "linkedin",
+      "title": "Business Development Manager",
+      "company": "QIMA",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Business Development Manager opportunity at QIMA in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-at-qima-4472764600",
       "date": "2026-12-03T00:00:00.000Z",
       "dateLabel": "03 Dec 2026"
     },
@@ -2092,17 +2136,6 @@
       "dateLabel": "03 Dec 2026"
     },
     {
-      "id": "linkedin:4472764600",
-      "source": "linkedin",
-      "title": "Business Development Manager",
-      "company": "QIMA",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Business Development Manager opportunity at QIMA in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-at-qima-4472764600",
-      "date": "2026-12-03T00:00:00.000Z",
-      "dateLabel": "03 Dec 2026"
-    },
-    {
       "id": "linkedin:4495705073",
       "source": "linkedin",
       "title": "Commercial Manager - Bakery",
@@ -2121,17 +2154,6 @@
       "location": "Al Qasim, Saudi Arabia",
       "description": "Sales Supervisor (Al-Qassim) opportunity at إنتاج | Entaj in Al Qasim, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/sales-supervisor-al-qassim-at-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-entaj-4498128715",
-      "date": "2026-12-03T00:00:00.000Z",
-      "dateLabel": "03 Dec 2026"
-    },
-    {
-      "id": "linkedin:4478692251",
-      "source": "linkedin",
-      "title": "Store Manager",
-      "company": "Majid Al Futtaim",
-      "location": "Jeddah, Makkah, Saudi Arabia",
-      "description": "Store Manager opportunity at Majid Al Futtaim in Jeddah, Makkah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/store-manager-at-majid-al-futtaim-4478692251",
       "date": "2026-12-03T00:00:00.000Z",
       "dateLabel": "03 Dec 2026"
     },
@@ -2213,13 +2235,13 @@
       "dateLabel": "03 Dec 2026"
     },
     {
-      "id": "linkedin:4489648026",
+      "id": "linkedin:4496514150",
       "source": "linkedin",
-      "title": "Senior Sales Operations Analyst",
-      "company": "Canonical",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. Canonical is hiring exceptional Sales Operations leaders and experienced analysts to grow and manage our global direct, alliance, channel partner and online sales. Our Sales Operations teams analyze and drive interventions to maximize net customer retention, and lead robust, repeatable processes to plan, manage and deliver revenue. You will partner with Canonical’s executive team across sales, business development, customer success, marketing, product management, commercial systems, delivery, finance and legal and provide a focal point to drive improvements. This position requires leadership, initiative and an analytical approach, a keen eye for detail and the ability to drive continuous improvements in processes, systems, governance and data quality. People that thrive in these roles are proactive problem solvers who are passionate about the opportunity to partner with sales leadership, our role in the technology industry bringing open source to a wider audience of innovators and enterprises, and the opportunity to design and drive programs in support of Canonical's continued success. Location: These roles will be based remotely in the EMEA, Americas regions. The role entails Delivering precise, scalable revenue operations for business through direct, indirect or online channels Leading and developing a team of revenue operations analysts in developing policies, driving processes and providing daily operational support and enablement to sales teams and partners Driving Sales Engagement, Training/Enablement/Data Enrichment, Customer Relationship Management, Configure Price Quote, Analytics and Commissions Instrumenting, measuring and improving policies and processes across teams covering the entire revenue operations spectrum Delivering metrics and reporting to monitor and improve revenue operations effectiveness, including new leads, pipeline, velocity, sal",
-      "url": "https://sa.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489648026",
+      "title": "Business Development Manager",
+      "company": "DHL Global Forwarding",
+      "location": "Makkah Region",
+      "description": "Would you like to be part of the most international company in the world? A company operating in more than 220 countries worldwide and has been pioneering cross-border express shipping since 1969. Would you like to be part of a business that connects people across the globe and want to make a difference? Then waste no time and join our amazing team at DHL Group. DHL Global Forwarding, Freight (DGFF) is the Group's air, ocean, and road freight specialist. We offer standardized transport as well as highly specialized end-to-end solutions to customers in a wide range of industries globally. Who finds the right solutions at the right time? You do! Then we need to hear from you. Grab this unique opportunity to join the best Freight forward company. DHL Global Forwarding has an opening for a Business Development Manager in Jeddah, Saudi Arabia Join us in connecting people and improving lives! In this Business Development Manager position Contribute to developing the business development strategy considering business strategy, financial objectives, Group guidelines and policies Draft business development plans and budgets including account management approach and account plans for assigned geographic region Monitor revenue generation, profit/ expense objectives and coordinate market and customer growth and retention rate Plan and ensure new business development initiatives/ operations and maximize exposure for DHL amongst targeted prospects Lead sales team to initiate and establish relationships with targeted prospects Deliver market studies and feasibility studies to assess market potential Prospect new business development opportunities through market research, developing marketing initiatives, etc. Explore business development opportunities with government authorities and relevant parties Identify, pursue and acquire profitable business relationships with key customers Develop major leads, conduct pre-proposal visitations and assist technical staff with proposal preparation Lead negotiations to obtain new customers and support team in difficult negotiations to secure critical sales Discuss with peers to communicate sales problems, business observations, prospect feedback, etc. Understand key trends and developments impacting business and identify change needs in business development plans Regularly enhance quality or value of existing business development methods and techniques and resolve problems that may not be clearly defined Convince external parties such as skeptical clients, institutions, etc. who are skeptical or unwilling to accept proposals or wher",
+      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-at-dhl-global-forwarding-4496514150",
       "date": "2026-12-02T00:00:00.000Z",
       "dateLabel": "02 Dec 2026"
     },
@@ -2235,13 +2257,13 @@
       "dateLabel": "02 Dec 2026"
     },
     {
-      "id": "linkedin:4495194125",
+      "id": "linkedin:4493290638",
       "source": "linkedin",
-      "title": "Retail Sales Supervisor",
-      "company": "Al-Hassan Ghazi Ibrahim Shaker Company",
-      "location": "Madinah Region",
-      "description": "Retail Sales Supervisor opportunity at Al-Hassan Ghazi Ibrahim Shaker Company in Madinah Region.",
-      "url": "https://sa.linkedin.com/jobs/view/retail-sales-supervisor-at-al-hassan-ghazi-ibrahim-shaker-company-4495194125",
+      "title": "Sales Manager - BES",
+      "company": "Brenntag",
+      "location": "Jeddah, Makkah, Saudi Arabia",
+      "description": "Brenntag is the global market leader in chemical distribution. The German based international company manages complex supply chains for both chemical manufacturers and consumers by simplifying market access to thousands of products and services. It combines a global network with outstanding local execution. Therefore, Brenntag is the industry’s most effective and preferred channel to the market for partners. At Brenntag, we are committed to providing our customers with products and services through dedication to unparalleled quality distribution. To accomplish this goal, we recognize the need for synergy between our vendors and employees. In order to meet and exceed the developing needs of our customers, we focus on complementing our current lines with new products and services. Further, we continue to expand our physical presence in the markets we serve to provide both our customers and vendors with a more efficient global partnership. Job Description The Sales Manager is responsible for executing Brenntag KSA’s sales strategy and representing the company in a professional manner in their sales territory while growing sales, gross profit and reporting on activities to external and internal audiences. He/she will become part of the Brenntag Essential Business Model. Required Business Acumen Conduct thorough market research and analysis to identify potential customers and opportunities within the western region in Energy, WT, Agro and industrial chemical sector within his/her territory. Managing ongoing, long-term contracts with clients, making sure we fulfil them in accordance with the terms and conditions set forth, and ensuring that it is both profitable and practical. Working with our regional management team as well as the global management team on developing and implementing a strategy in order to accelerate our growth in the regions with their help. Ensuring that all orders are placed on time and that all requirements are met by monitoring the entire supply chain for the products relevant to my clients and placed on time and all of the requirements by the regulating bodies are met. Develop and implement effective sales strategies to achieve sales targets and objectives. Provide technical expertise and product demonstrations to customers, addressing their needs and concerns. Responsible for the development of business for the western region in the energy, WT, Agro & industrial sector, which involves communicating with our international sourcing organization and providing products to our established clientele within the sector. Prepare detailed sales",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-bes-at-brenntag-4493290638",
       "date": "2026-12-02T00:00:00.000Z",
       "dateLabel": "02 Dec 2026"
     },
@@ -2257,24 +2279,24 @@
       "dateLabel": "02 Dec 2026"
     },
     {
-      "id": "linkedin:4493290638",
+      "id": "linkedin:4489648026",
       "source": "linkedin",
-      "title": "Sales Manager - BES",
-      "company": "Brenntag",
-      "location": "Jeddah, Makkah, Saudi Arabia",
-      "description": "Sales Manager - BES opportunity at Brenntag in Jeddah, Makkah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-bes-at-brenntag-4493290638",
+      "title": "Senior Sales Operations Analyst",
+      "company": "Canonical",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. Canonical is hiring exceptional Sales Operations leaders and experienced analysts to grow and manage our global direct, alliance, channel partner and online sales. Our Sales Operations teams analyze and drive interventions to maximize net customer retention, and lead robust, repeatable processes to plan, manage and deliver revenue. You will partner with Canonical’s executive team across sales, business development, customer success, marketing, product management, commercial systems, delivery, finance and legal and provide a focal point to drive improvements. This position requires leadership, initiative and an analytical approach, a keen eye for detail and the ability to drive continuous improvements in processes, systems, governance and data quality. People that thrive in these roles are proactive problem solvers who are passionate about the opportunity to partner with sales leadership, our role in the technology industry bringing open source to a wider audience of innovators and enterprises, and the opportunity to design and drive programs in support of Canonical's continued success. Location: These roles will be based remotely in the EMEA, Americas regions. The role entails Delivering precise, scalable revenue operations for business through direct, indirect or online channels Leading and developing a team of revenue operations analysts in developing policies, driving processes and providing daily operational support and enablement to sales teams and partners Driving Sales Engagement, Training/Enablement/Data Enrichment, Customer Relationship Management, Configure Price Quote, Analytics and Commissions Instrumenting, measuring and improving policies and processes across teams covering the entire revenue operations spectrum Delivering metrics and reporting to monitor and improve revenue operations effectiveness, including new leads, pipeline, velocity, sal",
+      "url": "https://sa.linkedin.com/jobs/view/senior-sales-operations-analyst-at-canonical-4489648026",
       "date": "2026-12-02T00:00:00.000Z",
       "dateLabel": "02 Dec 2026"
     },
     {
-      "id": "linkedin:4496514150",
+      "id": "linkedin:4495194125",
       "source": "linkedin",
-      "title": "Business Development Manager",
-      "company": "DHL Global Forwarding",
-      "location": "Makkah Region",
-      "description": "Business Development Manager opportunity at DHL Global Forwarding in Makkah Region.",
-      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-at-dhl-global-forwarding-4496514150",
+      "title": "Retail Sales Supervisor",
+      "company": "Al-Hassan Ghazi Ibrahim Shaker Company",
+      "location": "Madinah Region",
+      "description": "Retail Sales Supervisor opportunity at Al-Hassan Ghazi Ibrahim Shaker Company in Madinah Region.",
+      "url": "https://sa.linkedin.com/jobs/view/retail-sales-supervisor-at-al-hassan-ghazi-ibrahim-shaker-company-4495194125",
       "date": "2026-12-02T00:00:00.000Z",
       "dateLabel": "02 Dec 2026"
     },
@@ -2378,35 +2400,46 @@
       "dateLabel": "02 Dec 2026"
     },
     {
-      "id": "linkedin:4494879823",
+      "id": "linkedin:4494824192",
       "source": "linkedin",
-      "title": "Cluster Sales Manager - Saudi nationals only",
-      "company": "IHG Hotels & Resorts",
-      "location": "Al Khobar, Eastern, Saudi Arabia",
-      "description": "Cluster Sales Manager - Saudi nationals only opportunity at IHG Hotels & Resorts in Al Khobar, Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/cluster-sales-manager-saudi-nationals-only-at-ihg-hotels-resorts-4494879823",
+      "title": "National Sales Manager - TT",
+      "company": "Food People",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Food People is working with a leading FMCG company to recruit a National Sales Manager to drive commercial performance across the Traditional Trade channel in Saudi Arabia. The role will focus on distributor management, sales growth, market penetration, and commercial execution. The successful candidate will be commercially driven, with strong market knowledge, a practical approach to field execution, and the ability to influence distributor teams. Key Responsibilities: Develop and execute the commercial strategy for the Traditional Trade channel across Saudi Arabia Take ownership of sales, profitability, market share and distribution targets Manage distributor relationships, ensuring alignment on commercial objectives, sales targets and execution standards Monitor distributor performance, identify gaps and implement corrective action plans Drive numeric distribution, product availability and market penetration across the country Conduct regular market visits to evaluate field execution, identify growth opportunities and strengthen customer relationships Coach, influence and develop distributor sales teams to improve commercial performance Develop and optimize route-to-market strategies and trade marketing initiatives Lead sales forecasting, demand planning and regular business performance reviews Work closely with Marketing, Finance and Supply Chain to ensure alignment on commercial priorities Key Ingredients: Must have a minimum of 6 years of commercial experience within the FMCG industry, specifically in sales and distribution Must have extensive experience managing the Traditional Trade channel in Saudi Arabia, with strong knowledge of the market across different regions Must have proven distributor management experience, with the ability to influence and develop sales teams without direct reporting lines Must have a strong track record of delivering sales and profitability targets, growing market share and expanding distribution Must demonstrate strong field execution capabilities and a solid understanding of route-to-market strategies and trade marketing Must possess excellent negotiation, stakeholder management, and relationship-building skills Must be highly independent, proactive and comfortable operating in an individual contributor role Must be based in or willing to relocate to Riyadh, with flexibility to travel frequently across Saudi Arabia Preferably have experience working for a multinational FMCG company operating through distributor partnerships Preferably have strong Arabic and English communication skills Please note that only candida",
+      "url": "https://sa.linkedin.com/jobs/view/national-sales-manager-tt-at-food-people-4494824192",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
     {
-      "id": "linkedin:4496779497",
+      "id": "linkedin:4489462039",
       "source": "linkedin",
-      "title": "Sales Manager MRO",
-      "company": "Valmet",
-      "location": "Dammam, Eastern, Saudi Arabia",
-      "description": "Sales Manager MRO opportunity at Valmet in Dammam, Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-mro-at-valmet-4496779497",
+      "title": "Network Control Senior Sales Manager - Gulf and Iraq",
+      "company": "Hitachi Energy",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Network Control Senior Sales Manager - Gulf and Iraq opportunity at Hitachi Energy in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/network-control-senior-sales-manager-gulf-and-iraq-at-hitachi-energy-4489462039",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
     {
-      "id": "linkedin:4496738038",
+      "id": "linkedin:4496717940",
       "source": "linkedin",
       "title": "Sales Manager",
       "company": "Emerson",
-      "location": "Saudi Arabia",
-      "description": "Job Description Job Summary: If you are a Sales Manager- EPC Accounts professional looking for an opportunity to grow your career, this role offers the chance to make a meaningful impact by driving growth of Emerson’s Isolation and Actuated Valves portfolio across EPCs and OEMs in the Saudi Arabia & Bahrain. Based in Saudi Arabia , the position focuses on EPCs strategic relationship, early project engagement (FEED and pre-award) to influence specifications, secure approvals, and convert qualified opportunities into awarded orders. Reporting to the Regional Sales Manager – Isolation Valves & Actuation, Western MEA, the role combines strategic account ownership and engineered solution selling to deliver sustained orders, revenue growth, and increased market share. In This Role, Your Responsibilities Will Be: Manage and grow assigned EPC and OEM key accounts across the SAUDI ARABIA & Bahrain, with a primary focus on Isolation and Actuated Valves. Engage customers early during FEED and conceptual engineering phases to support solution development and influence project specifications. Position Emerson’s Isolation and Actuation portfolio by acting as a trusted technical and commercial advisor to engineering, procurement, and leadership stakeholders. Achieve or exceed assigned financial targets, including annual budget and quarterly forecasts, in alignment with the Isolation Valves business plan. Build and sustain strong, multi ‑ level relationships across EPCs, OEMs, and FEED contractors, engaging key decision ‑ makers and influencers. Maintain an accurate and robust opportunity pipeline, providing reliable forecasts aligned with sales and operations planning processes. Collaborate cross ‑ functionally with Global Project Pursuit, End User Sales, Inside Sales, Product Engineering, Finance, and Operations teams to identify, pursue, and secure project opportunities and order growth. Gather, analyze, and share timely market insights, competitive intelligence, and industry trends to support strategic decision ‑ making. Grow business of datacenter in the kingdom and keep Emerson registered in all the AVL. Diversify the funnel industries to include strong funnel of projects O&G, Chemicals, P&W, Mining, Datacenters. Adhere to Health, Safety & Environment policies as laid by the organization. Who You Are: You communicate with clarity and impact, translating complex technical and commercial concepts into compelling value propositions that resonate with diverse stakeholders. You demonstrate strong business insight, balancing commercial acumen with sound judgement to neg",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-emerson-4496738038",
+      "location": "Dhahran, Eastern, Saudi Arabia",
+      "description": "Sales Manager opportunity at Emerson in Dhahran, Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-emerson-4496717940",
+      "date": "2026-12-01T00:00:00.000Z",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "id": "linkedin:4488877673",
+      "source": "linkedin",
+      "title": "Sales Manager",
+      "company": "JD.COM",
+      "location": "Riyadh Region",
+      "description": "Sales Manager opportunity at JD.COM in Riyadh Region.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-jd-com-4488877673",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
@@ -2416,30 +2449,8 @@
       "title": "Sales Section Head - OOH",
       "company": "Nestlé",
       "location": "Medina, Al Madinah, Saudi Arabia",
-      "description": "Sales Section Head – Out Of Home Channel Location: Madinah, Saudi Arabia Workplace Type: On-site Department: Sales - Out-of-Home Reports To: Regional HOD Business Manager Employment Type: Full-Time Position Summary Nestlé Waters is the global leader in bottled water, proudly producing Al Manhal and Nestlé Pure Life in Saudi Arabia. As part of our Out-of-Home transformation journey, we are seeking a dynamic, field-oriented Sale Section Head to lead our strategy across B2B, Hotels, Restaurants, Cafés, and Catering channels. This role combines strategic leadership with hands-on execution to expand Nestlé Waters’ footprint in the Saudi market, strengthen distributor partnerships, and deliver exceptional service and commercial excellence across all key accounts. A DAY IN THE LIFE... Develop and execute the Ouf Of Home Channel Business Plan aligned with the company’s growth ambitions and profitability targets. Identify, develop, and secure new business opportunities within hospitality, catering, and coffee chains. Build and maintain long-term partnerships with national chains and key foodservice operators. Lead the transition to Route-to-Market, optimizing coverage, service standards, and ROI. Manage channel pricing, trade terms, and rebate frameworks to ensure financial discipline and competitive positioning. Coach, lead, and inspire a team of sales professionals and key account executives to achieve volume, revenue, and margin objectives. Partner cross-functionally with Trade Marketing, Supply Chain, and Finance to ensure seamless execution and customer satisfaction. Monitor performance through KPIs (Volume, NNS, OTIF, Visibility, Overdue) and lead Quarterly Business Reviews (QBRs) with key stakeholders. Champion Nestlé’s standards of ethics, quality, and sustainability in every customer interaction. What Will Make You Successful Bachelor’s degree in business administration, Marketing, or related field; MBA is a plus. 3 – 5 years of progressive commercial experience in FMCG or Beverages, including 3+ years in B2B/ HORECA channel leadership. Strong track record in key account management, negotiation, and P&L ownership. Deep understanding of Saudi B2B/HORECA ecosystem, procurement cycles, and market dynamics. Excellent analytical, interpersonal, and leadership skills. Proficiency in SAP, Power BI, and MS Excel. Fluent in English; Arabic is an advantage. Valid Saudi Driving License and flexibility to travel nationally. What We Offer At Nestlé When you join Nestlé Waters, you become part of a global team that values integrity, collaboration, and excellence. We b",
+      "description": "Sales Section Head - OOH opportunity at Nestlé in Medina, Al Madinah, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/sales-section-head-ooh-at-nestl%C3%A9-4496085106",
-      "date": "2026-12-01T00:00:00.000Z",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "id": "linkedin:4496722112",
-      "source": "linkedin",
-      "title": "Sales Marketing Manager",
-      "company": "Lantern Systems Co. Ltd",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "We’re Hiring: Sales & Marketing Manager – Telecom & HCIS Security Systems Job Purpose The Sales Manager will develop and execute sales strategies for Telecom, ELV, ICT, and HCIS Security Systems solutions across the Kingdom of Saudi Arabia. The role focuses on generating new business opportunities and managing key client relationships. Key Responsibilities Identify and develop new business opportunities within the government, oil & gas, industrial, utility, infrastructure, and commercial sectors. Build strong relationships with clients, consultants, EPC contractors, and technology partners. Sales & Tender Management Review RFQs, RFPs, and tender documents. Coordinate with engineering and estimation teams to prepare technical and commercial proposals. Ensure timely proposal submission and compliance with customer requirements. Qualifications Bachelor’s degree in Electrical Engineering, Electronics Engineering, Telecommunications Engineering, Computer Engineering, Business Administration, or a related field. A valid Saudi driving license is preferred. Experience 5–10 years of sales experience in Telecom & HCIS Security Systems",
-      "url": "https://sa.linkedin.com/jobs/view/sales-marketing-manager-at-lantern-systems-co-ltd-4496722112",
-      "date": "2026-12-01T00:00:00.000Z",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "id": "linkedin:4496264688",
-      "source": "linkedin",
-      "title": "Sales Support Supervisor | alfanar Electric",
-      "company": "alfanar",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Sales Support Supervisor | alfanar Electric opportunity at alfanar in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-support-supervisor-alfanar-electric-at-alfanar-4496264688",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
@@ -2455,24 +2466,46 @@
       "dateLabel": "01 Dec 2026"
     },
     {
-      "id": "linkedin:4494824192",
+      "id": "linkedin:4472711105",
       "source": "linkedin",
-      "title": "National Sales Manager - TT",
-      "company": "Food People",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "National Sales Manager - TT opportunity at Food People in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/national-sales-manager-tt-at-food-people-4494824192",
+      "title": "Senior Commercial Manager",
+      "company": "Mace",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Senior Commercial Manager opportunity at Mace in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/senior-commercial-manager-at-mace-4472711105",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
     {
-      "id": "linkedin:4487443750",
+      "id": "linkedin:4496264688",
       "source": "linkedin",
-      "title": "Partner Sales Manager - IHV Alliances",
-      "company": "Canonical",
+      "title": "Sales Support Supervisor | alfanar Electric",
+      "company": "alfanar",
       "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Partner Sales Manager - IHV Alliances opportunity at Canonical in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/partner-sales-manager-ihv-alliances-at-canonical-4487443750",
+      "description": "Sales Support Supervisor | alfanar Electric opportunity at alfanar in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-support-supervisor-alfanar-electric-at-alfanar-4496264688",
+      "date": "2026-12-01T00:00:00.000Z",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "id": "linkedin:4496691084",
+      "source": "linkedin",
+      "title": "Clinical Training Lead - KSA (Field)",
+      "company": "Insulet Corporation",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Clinical Training Lead - KSA (Field) opportunity at Insulet Corporation in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/clinical-training-lead-ksa-field-at-insulet-corporation-4496691084",
+      "date": "2026-12-01T00:00:00.000Z",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "id": "linkedin:4496779497",
+      "source": "linkedin",
+      "title": "Sales Manager MRO",
+      "company": "Valmet",
+      "location": "Dammam, Eastern, Saudi Arabia",
+      "description": "Sales Manager MRO opportunity at Valmet in Dammam, Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-mro-at-valmet-4496779497",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
@@ -2499,24 +2532,46 @@
       "dateLabel": "01 Dec 2026"
     },
     {
-      "id": "linkedin:4489462039",
+      "id": "linkedin:4494879823",
       "source": "linkedin",
-      "title": "Network Control Senior Sales Manager - Gulf and Iraq",
-      "company": "Hitachi Energy",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "enior Sales Manager, Network Control Solutions (SCADA, EMS, DMS, OMS, ADMS) Reporting Line: Middle East and Africa - Head of Sales for Network Control Solution Line Job Type: Full Time Mission Statement Hitachi Energy is seeking a highly motivated and experienced Senior Sales Manager to drive growth of Network Control solutions across the Middle East and Africa. The role focuses on SCADA, EMS, DMS, OMS, ADMS, Generation, Transmission and Distribution applications, building long-term customer relationships, leading strategic pursuits and closing complex utility projects. The ideal candidate must possess deep domain expertise in Network Control and utility operations and be capable of engaging utility executives, delivering compelling presentations and leading commercial negotiations. Main Accountabilities Deliver order intake, revenue and profitability targets for Network Control solutions and services. Develop and maintain executive-level customer relationships. Lead opportunity qualification, pursuit strategy, offer preparation, negotiations, closure and booking. Drive market development across MEA and identify new opportunities. Coordinate with technical experts, bid managers and account teams. Maintain accurate forecasting, CRM reporting and business reviews. Support marketing and thought leadership activities. Qualifications And Requirements Bachelor degree in Electrical, Electronics, Automation, Power Systems Engineering or equivalent. Minimum 10 years within the power and energy industry. Minimum 7 years in Grid Automation, Power Systems or Digital Utility solution sales. Minimum 5 years selling Network Control solutions including SCADA, EMS, DMS/ADMS, OMS and Generation Management Systems. Extensive knowledge of Generation, Transmission and Distribution operations is mandatory. Applicants must possess direct and substantial experience in Network Control, SCADA, EMS, DMS, OMS, ADMS or closely related utility software domains. Applicants with non-relevant industry or product experience will not be considered. Proven customer-facing experience including executive presentations, solution workshops and commercial negotiations. Demonstrated track record closing large-scale utility digitalization projects. Fluency in French and English is mandatory. Arabic is highly desirable. Ability to conduct presentations and negotiations in French and English. Traveling expectancy across the Middle East and Africa. Publication date : 2026-11-10",
-      "url": "https://sa.linkedin.com/jobs/view/network-control-senior-sales-manager-gulf-and-iraq-at-hitachi-energy-4489462039",
+      "title": "Cluster Sales Manager - Saudi nationals only",
+      "company": "IHG Hotels & Resorts",
+      "location": "Al Khobar, Eastern, Saudi Arabia",
+      "description": "Cluster Sales Manager - Saudi nationals only opportunity at IHG Hotels & Resorts in Al Khobar, Eastern, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/cluster-sales-manager-saudi-nationals-only-at-ihg-hotels-resorts-4494879823",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
     {
-      "id": "linkedin:4472711105",
+      "id": "linkedin:4496738038",
       "source": "linkedin",
-      "title": "Senior Commercial Manager",
-      "company": "Mace",
+      "title": "Sales Manager",
+      "company": "Emerson",
+      "location": "Saudi Arabia",
+      "description": "Job Description Job Summary: If you are a Sales Manager- EPC Accounts professional looking for an opportunity to grow your career, this role offers the chance to make a meaningful impact by driving growth of Emerson’s Isolation and Actuated Valves portfolio across EPCs and OEMs in the Saudi Arabia & Bahrain. Based in Saudi Arabia , the position focuses on EPCs strategic relationship, early project engagement (FEED and pre-award) to influence specifications, secure approvals, and convert qualified opportunities into awarded orders. Reporting to the Regional Sales Manager – Isolation Valves & Actuation, Western MEA, the role combines strategic account ownership and engineered solution selling to deliver sustained orders, revenue growth, and increased market share. In This Role, Your Responsibilities Will Be: Manage and grow assigned EPC and OEM key accounts across the SAUDI ARABIA & Bahrain, with a primary focus on Isolation and Actuated Valves. Engage customers early during FEED and conceptual engineering phases to support solution development and influence project specifications. Position Emerson’s Isolation and Actuation portfolio by acting as a trusted technical and commercial advisor to engineering, procurement, and leadership stakeholders. Achieve or exceed assigned financial targets, including annual budget and quarterly forecasts, in alignment with the Isolation Valves business plan. Build and sustain strong, multi ‑ level relationships across EPCs, OEMs, and FEED contractors, engaging key decision ‑ makers and influencers. Maintain an accurate and robust opportunity pipeline, providing reliable forecasts aligned with sales and operations planning processes. Collaborate cross ‑ functionally with Global Project Pursuit, End User Sales, Inside Sales, Product Engineering, Finance, and Operations teams to identify, pursue, and secure project opportunities and order growth. Gather, analyze, and share timely market insights, competitive intelligence, and industry trends to support strategic decision ‑ making. Grow business of datacenter in the kingdom and keep Emerson registered in all the AVL. Diversify the funnel industries to include strong funnel of projects O&G, Chemicals, P&W, Mining, Datacenters. Adhere to Health, Safety & Environment policies as laid by the organization. Who You Are: You communicate with clarity and impact, translating complex technical and commercial concepts into compelling value propositions that resonate with diverse stakeholders. You demonstrate strong business insight, balancing commercial acumen with sound judgement to neg",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-emerson-4496738038",
+      "date": "2026-12-01T00:00:00.000Z",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "id": "linkedin:4496722112",
+      "source": "linkedin",
+      "title": "Sales Marketing Manager",
+      "company": "Lantern Systems Co. Ltd",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "We’re Hiring: Sales & Marketing Manager – Telecom & HCIS Security Systems Job Purpose The Sales Manager will develop and execute sales strategies for Telecom, ELV, ICT, and HCIS Security Systems solutions across the Kingdom of Saudi Arabia. The role focuses on generating new business opportunities and managing key client relationships. Key Responsibilities Identify and develop new business opportunities within the government, oil & gas, industrial, utility, infrastructure, and commercial sectors. Build strong relationships with clients, consultants, EPC contractors, and technology partners. Sales & Tender Management Review RFQs, RFPs, and tender documents. Coordinate with engineering and estimation teams to prepare technical and commercial proposals. Ensure timely proposal submission and compliance with customer requirements. Qualifications Bachelor’s degree in Electrical Engineering, Electronics Engineering, Telecommunications Engineering, Computer Engineering, Business Administration, or a related field. A valid Saudi driving license is preferred. Experience 5–10 years of sales experience in Telecom & HCIS Security Systems",
+      "url": "https://sa.linkedin.com/jobs/view/sales-marketing-manager-at-lantern-systems-co-ltd-4496722112",
+      "date": "2026-12-01T00:00:00.000Z",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "id": "linkedin:4487443750",
+      "source": "linkedin",
+      "title": "Partner Sales Manager - IHV Alliances",
+      "company": "Canonical",
       "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Senior Commercial Manager opportunity at Mace in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/senior-commercial-manager-at-mace-4472711105",
+      "description": "Partner Sales Manager - IHV Alliances opportunity at Canonical in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/partner-sales-manager-ihv-alliances-at-canonical-4487443750",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
@@ -2554,28 +2609,6 @@
       "dateLabel": "01 Dec 2026"
     },
     {
-      "id": "linkedin:4496717940",
-      "source": "linkedin",
-      "title": "Sales Manager",
-      "company": "Emerson",
-      "location": "Dhahran, Eastern, Saudi Arabia",
-      "description": "Sales Manager opportunity at Emerson in Dhahran, Eastern, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-emerson-4496717940",
-      "date": "2026-12-01T00:00:00.000Z",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "id": "linkedin:4488877673",
-      "source": "linkedin",
-      "title": "Sales Manager",
-      "company": "JD.COM",
-      "location": "Riyadh Region",
-      "description": "Sales Manager opportunity at JD.COM in Riyadh Region.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-at-jd-com-4488877673",
-      "date": "2026-12-01T00:00:00.000Z",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
       "id": "linkedin:4485442701",
       "source": "linkedin",
       "title": "Manager - Sales (Jeddah)",
@@ -2583,17 +2616,6 @@
       "location": "Jeddah, Makkah, Saudi Arabia",
       "description": "Manager - Sales (Jeddah) opportunity at TBO.COM in Jeddah, Makkah, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/manager-sales-jeddah-at-tbo-com-4485442701",
-      "date": "2026-12-01T00:00:00.000Z",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "id": "linkedin:4496691084",
-      "source": "linkedin",
-      "title": "Clinical Training Lead - KSA (Field)",
-      "company": "Insulet Corporation",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Clinical Training Lead - KSA (Field) opportunity at Insulet Corporation in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/clinical-training-lead-ksa-field-at-insulet-corporation-4496691084",
       "date": "2026-12-01T00:00:00.000Z",
       "dateLabel": "01 Dec 2026"
     },
@@ -2664,6 +2686,17 @@
       "dateLabel": "30 Nov 2026"
     },
     {
+      "id": "linkedin:4494531761",
+      "source": "linkedin",
+      "title": "Fleet Sales Manager",
+      "company": "Al Ghurair",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Fleet Sales Manager opportunity at Al Ghurair in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/fleet-sales-manager-at-al-ghurair-4494531761",
+      "date": "2026-11-30T00:00:00.000Z",
+      "dateLabel": "30 Nov 2026"
+    },
+    {
       "id": "linkedin:4496302453",
       "source": "linkedin",
       "title": "Paper Sales Manager",
@@ -2682,17 +2715,6 @@
       "location": "Saudi Arabia",
       "description": "Commercial Manager opportunity at Hilton in Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/commercial-manager-at-hilton-4496396136",
-      "date": "2026-11-30T00:00:00.000Z",
-      "dateLabel": "30 Nov 2026"
-    },
-    {
-      "id": "linkedin:4494531761",
-      "source": "linkedin",
-      "title": "Fleet Sales Manager",
-      "company": "Al Ghurair",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Fleet Sales Manager opportunity at Al Ghurair in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/fleet-sales-manager-at-al-ghurair-4494531761",
       "date": "2026-11-30T00:00:00.000Z",
       "dateLabel": "30 Nov 2026"
     },
@@ -2917,6 +2939,17 @@
       "dateLabel": "29 Nov 2026"
     },
     {
+      "id": "linkedin:4495394457",
+      "source": "linkedin",
+      "title": "Business Development Manager",
+      "company": "Ant International",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Business Development Manager opportunity at Ant International in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-at-ant-international-4495394457",
+      "date": "2026-11-28T00:00:00.000Z",
+      "dateLabel": "28 Nov 2026"
+    },
+    {
       "id": "linkedin:4444469105",
       "source": "linkedin",
       "title": "Commercial Operations Manager",
@@ -2935,17 +2968,6 @@
       "location": "Riyadh, Saudi Arabia",
       "description": "Sr. Technical Field Sales Manager META Region opportunity at Clarios in Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/sr-technical-field-sales-manager-meta-region-at-clarios-4471496462",
-      "date": "2026-11-28T00:00:00.000Z",
-      "dateLabel": "28 Nov 2026"
-    },
-    {
-      "id": "linkedin:4495394457",
-      "source": "linkedin",
-      "title": "Business Development Manager",
-      "company": "Ant International",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "About Alipay+ Alipay+ is a cross-border digital payment and marketing platform that connects merchants with consumers across multiple e-wallets and payment methods worldwide. We enable seamless payment experiences for travelers and online shoppers, partnering with leading digital wallets across Asia and beyond. Our technology powers millions of transactions daily, making cross-border commerce simple and accessible. Why this role Alipay+ is scaling its merchant network across Saudi's highest-traffic districts and pilgrim corridors. We're hiring a commercially driven, execution-focused BD to own merchant activation and launch projects end-to-end—from signing key merchants to driving QR density and brand presence on the ground.This role requires travelling across KSA (Riyadh / Jeddah / Makkah / Madinah) What you'll own Merchants you sign, activate and grow: own end-to-end merchant performance across focus commercial districts in Saudi, setting and owning penetration, payment adoption and operational standards. Regional network expansion: build and manage partnerships with key merchants, malls and attractions to secure Alipay+ activation, campaign participation and premium visibility. District & seasonal impact: execute high-impact district activations and Hajj / Umrah-season promotions in Riyadh, Jeddah, Makkah and Madinah, aligned to pilgrim flow and purchase behaviour. Operational readiness: oversee end-to-end POSM planning, management, merchant communication and deployment so Alipay+ is operationally ready and visibly present on the ground. Project delivery: act as business owner for launch and expansion projects—scoping, sequencing and delivering on-time, high-quality milestones. How you'll work As project owner you'll orchestrate cross-functional teams (Product, Tech, Legal, Compliance, Risk, Ops) to surface and resolve blockers early, keeping launches ready on schedule. Deep collaboration with bank and acquiring partners (and regulators where required) is core to the role—working within Saudi's payment ecosystem including SAMA, mada and the broader acquiring landscape. What we're looking for 3–5 years in business development, with a strong command of the Saudi market and a real local network across merchants, malls and attractions. Must have: a working, hands-on understanding of the pilgrim path and purchase behaviour in Makkah / Madinah, and how to commercialise it. Operating style: strategic and commercially driven, with proven negotiation, stakeholder management and end-to-end project management. Payment ecosystem knowledge is a strong plus; regula",
-      "url": "https://sa.linkedin.com/jobs/view/business-development-manager-at-ant-international-4495394457",
       "date": "2026-11-28T00:00:00.000Z",
       "dateLabel": "28 Nov 2026"
     },
@@ -3247,6 +3269,39 @@
       "dateLabel": "25 Nov 2026"
     },
     {
+      "id": "linkedin:4493435550",
+      "source": "linkedin",
+      "title": "Sales Manager - Cigna Healthcare",
+      "company": "Cigna Healthcare",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "description": "Sales Manager - Cigna Healthcare opportunity at Cigna Healthcare in Riyadh, Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/sales-manager-cigna-healthcare-at-cigna-healthcare-4493435550",
+      "date": "2026-11-25T00:00:00.000Z",
+      "dateLabel": "25 Nov 2026"
+    },
+    {
+      "id": "linkedin:4494909071",
+      "source": "linkedin",
+      "title": "Channel Sales Manager",
+      "company": "Alcatel-Lucent Enterprise",
+      "location": "Riyadh, Saudi Arabia",
+      "description": "Channel Sales Manager opportunity at Alcatel-Lucent Enterprise in Riyadh, Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/channel-sales-manager-at-alcatel-lucent-enterprise-4494909071",
+      "date": "2026-11-25T00:00:00.000Z",
+      "dateLabel": "25 Nov 2026"
+    },
+    {
+      "id": "linkedin:4470634534",
+      "source": "linkedin",
+      "title": "Assistant Training Manager (Pre-Opening) - DoubleTree by Hilton Riyadh Olaya North",
+      "company": "Hilton",
+      "location": "Saudi Arabia",
+      "description": "Assistant Training Manager (Pre-Opening) - DoubleTree by Hilton Riyadh Olaya North opportunity at Hilton in Saudi Arabia.",
+      "url": "https://sa.linkedin.com/jobs/view/assistant-training-manager-pre-opening-doubletree-by-hilton-riyadh-olaya-north-at-hilton-4470634534",
+      "date": "2026-11-25T00:00:00.000Z",
+      "dateLabel": "25 Nov 2026"
+    },
+    {
       "id": "linkedin:4494475426",
       "source": "linkedin",
       "title": "Assistant Store Manager",
@@ -3265,17 +3320,6 @@
       "location": "Riyadh, Riyadh, Saudi Arabia",
       "description": "Operations Manager | Retail | KSA opportunity at Al-Futtaim in Riyadh, Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/operations-manager-retail-ksa-at-al-futtaim-4494691000",
-      "date": "2026-11-25T00:00:00.000Z",
-      "dateLabel": "25 Nov 2026"
-    },
-    {
-      "id": "linkedin:4470634534",
-      "source": "linkedin",
-      "title": "Assistant Training Manager (Pre-Opening) - DoubleTree by Hilton Riyadh Olaya North",
-      "company": "Hilton",
-      "location": "Saudi Arabia",
-      "description": "Job Description Exceptional Hospitality Starts with You Picture yourself brightening someone’s day. When you join our Hotels team, that’s exactly what you’ll do every time you come to work! As a Assistant Training Manager , you’re not just managing training initiatives for hotel team members – you’re spreading the light and warmth of hospitality by delivering memorable experiences that make the stay for every guest. Responsibilities Here's what you'll do during a typical day: Develop training programs: Design, plan, and deliver hotel training programs in alignment with corporate goals and industry standards, inclusive of topics such as harassment-free workplace, diversity, new team member orientation, leadership, and service Monitor and review performance: Conduct meetings with department managers, trainers, and team members to review performance trends, develop action plans, and recognize achievements Deliver continuous improvement: Assess existing training initiatives, identify opportunities for enhancement, and recommend solutions to address specific department needs Manage training records: Track, maintain, and audit individual team member training records using designated systems and tools Oversee departmental training programs: Manage and monitor department-specific training programs such as alcohol awareness, food safety, job skills checklists, and educational assistance Inspire and develop the team: Supervise and support team members, monitor performance, provide coaching, and foster a positive and productive work environment Qualifications What It Takes to Make the Stay At Hilton, Our Core Values Define What It Takes To Succeed Here And Guide The Qualities We Look For In Every Team Member A passion for spreading the light and warmth of Hospitality . Acting with Integrity and always doing the right thing. Inspiring others through Leadership . A belief that Teamwork drives the best outcomes. A sense of Ownership and accountability. And a focus on the Now , bringing urgency and discipline to every moment, knowing it can make a lasting impact. About Us Join an Award-Winning Workplace Culture At Hilton, we don’t just deliver exceptional experiences for our guests—we build an exceptional workplace for the Team Members who make it all possible. As a global leader in hospitality, we’ve welcomed more than 3 billion guests worldwide, all while staying true to our founding vision: to fill the earth with the light and warmth of hospitality. Our award-winning culture has earned us repeated recognition on the World’s Best Workplaces list by Great Place to Wor",
-      "url": "https://sa.linkedin.com/jobs/view/assistant-training-manager-pre-opening-doubletree-by-hilton-riyadh-olaya-north-at-hilton-4470634534",
       "date": "2026-11-25T00:00:00.000Z",
       "dateLabel": "25 Nov 2026"
     },
@@ -3309,28 +3353,6 @@
       "location": "Riyadh, Riyadh, Saudi Arabia",
       "description": "Commercial Director (KSA) opportunity at Calo Inc. in Riyadh, Riyadh, Saudi Arabia.",
       "url": "https://sa.linkedin.com/jobs/view/commercial-director-ksa-at-calo-inc-4494962448",
-      "date": "2026-11-25T00:00:00.000Z",
-      "dateLabel": "25 Nov 2026"
-    },
-    {
-      "id": "linkedin:4493435550",
-      "source": "linkedin",
-      "title": "Sales Manager - Cigna Healthcare",
-      "company": "Cigna Healthcare",
-      "location": "Riyadh, Riyadh, Saudi Arabia",
-      "description": "Sales Manager - Cigna Healthcare opportunity at Cigna Healthcare in Riyadh, Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/sales-manager-cigna-healthcare-at-cigna-healthcare-4493435550",
-      "date": "2026-11-25T00:00:00.000Z",
-      "dateLabel": "25 Nov 2026"
-    },
-    {
-      "id": "linkedin:4494909071",
-      "source": "linkedin",
-      "title": "Channel Sales Manager",
-      "company": "Alcatel-Lucent Enterprise",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Channel Sales Manager opportunity at Alcatel-Lucent Enterprise in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/channel-sales-manager-at-alcatel-lucent-enterprise-4494909071",
       "date": "2026-11-25T00:00:00.000Z",
       "dateLabel": "25 Nov 2026"
     },
@@ -3496,28 +3518,6 @@
       "location": "Riyadh, Saudi Arabia",
       "description": "ROLE SUMMARY Drives the execution of sport-focused training programs, onboarding, and athlete development initiatives across stores. This includes store-wide training plans, store visits, and execution of in-store training courses to ensure consistent delivery and impact. Ensures seamless coordination of training logistics, content, and delivery while partnering with store teams, HR, and key stakeholders to maintain alignment and execution excellence. Support in building a strong culture of continuous learning, identifying performance gaps, and activating training solutions that elevate athlete performance, enhance consumer experience, and drive business results. KEY RESPONSIBILITIES Training Strategy & Execution: Develops and executes store-wide training plans, including store visits and in-store training delivery, aligned with seasonal sport priorities. Coordinates end-to-end training rollout across stores, offices, and distribution centers, ensuring smooth execution and follow-through. Content & Learning Experience: Adapts global content into locally relevant, sport-focused training while maintaining consistency in learning outcomes. Delivers engaging learning experiences that strengthen product knowledge, selling skills, and service standards. LMS & Reporting: Manages LMS, training data, and records, ensuring accurate tracking of completion and participation. Provides regular reporting on training coverage, effectiveness, and impact. Stakeholder Collaboration & Needs Analysis: Partners with Store Managers, Ops & Area Managers, and HR to identify training needs and close capability gaps. Ensures clear communication and alignment on training plans and expectations. Onboarding & Development: Supports On-boarding and continuous development through structured learning, coaching, and on-floor experience. Performance & Continuous Improvement: Tracks training effectiveness, gathers feedback, and applies insights to continuously improve learning impact and business performance. QUALIFICATIONS AND REQUIREMENTS Bachelor’s degree in human resources, Business Administration, Psychology, or related field. 2–4 years of experience in HR, training coordination, or retail learning roles. Exposure to retail operations or front-line training is an advantage. Experience with LMS systems, training logistics, or facilitation preferred. Strong communication and presentation skills. Good planning and organizational skills. Ability to facilitate basic training sessions. Familiarity with LMS platforms and e-learning tools. Proficiency in MS Office (PowerPoint, Excel, Word). Ab",
       "url": "https://sa.linkedin.com/jobs/view/assistant-manager-%E2%80%93-product-training-at-gmg-4492678526",
-      "date": "2026-11-24T00:00:00.000Z",
-      "dateLabel": "24 Nov 2026"
-    },
-    {
-      "id": "linkedin:4476786321",
-      "source": "linkedin",
-      "title": "Cluster Assistant Director of Sales",
-      "company": "Hilton",
-      "location": "Mecca, Makkah, Saudi Arabia",
-      "description": "Cluster Assistant Director of Sales opportunity at Hilton in Mecca, Makkah, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/cluster-assistant-director-of-sales-at-hilton-4476786321",
-      "date": "2026-11-24T00:00:00.000Z",
-      "dateLabel": "24 Nov 2026"
-    },
-    {
-      "id": "linkedin:4494314533",
-      "source": "linkedin",
-      "title": "Contracts/Commercial Manager",
-      "company": "Hill International, Inc.",
-      "location": "Riyadh, Saudi Arabia",
-      "description": "Contracts/Commercial Manager opportunity at Hill International, Inc. in Riyadh, Saudi Arabia.",
-      "url": "https://sa.linkedin.com/jobs/view/contracts-commercial-manager-at-hill-international-inc-4494314533",
       "date": "2026-11-24T00:00:00.000Z",
       "dateLabel": "24 Nov 2026"
     }
